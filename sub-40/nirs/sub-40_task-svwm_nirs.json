@@ -1,0 +1,19 @@
+{
+  "TaskName": "svwm",
+  "SamplingFrequency": 5.08626,
+  "NIRSChannelCount": 232,
+  "NIRSSourceOptodeCount": 32,
+  "NIRSDetectorOptodeCount": 46,
+  "RecordingDuration": 3049.19,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medizintechnik GmbH",
+  "ManufacturersModelName": "NIRSport2",
+  "PowerLineFrequency": 50.0,
+  "SoftwareFilters": "n/a",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0
+}

@@ -1,0 +1,24 @@
+{
+  "participant_id": {
+    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+  },
+  "age": {
+    "Description": "Age as given in the source (participants.tsv, or the recording file header)",
+    "Units": "year"
+  },
+  "sex": {
+    "Description": "Sex as given in the source"
+  },
+  "handedness": {
+    "Description": "Handedness as given in the source"
+  },
+  "included_beh": {
+    "Description": "included_beh as given in the source per-subject table or folder layout"
+  },
+  "included_nirs": {
+    "Description": "included_nirs as given in the source per-subject table or folder layout"
+  },
+  "head_size": {
+    "Description": "head_size as given in the source per-subject table or folder layout"
+  }
+}
