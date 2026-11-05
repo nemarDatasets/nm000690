@@ -1,0 +1,28 @@
+{
+ "name": "Symmetry and Visual Working Memory (SVWM)",
+ "participants_csv": {
+  "path": "main/rawdata.zip!rawdata/participants.csv",
+  "id_col": "participant_id",
+  "id_regex": "^sub-(\\d+)$",
+  "cols": {
+   "age": "age",
+   "sex": "sex",
+   "hand": "handedness",
+   "included_beh": "included_beh",
+   "included_nirs": "included_nirs",
+   "head_size": "head_size"
+  }
+ },
+ "participants_note": [
+  "Columns age (years), sex (F/M), handedness (R/L/A), included_beh, included_nirs and head_size (cm) are copied from the source rawdata/participants.csv; their meaning is defined in the source rawdata/participants.json.",
+  "included_nirs marks the 26 subjects used in the paper's fNIRS analysis; this copy holds all 37 recordings released (31.6 h), which is why the census lists 26 subjects / 22.14 h from the paper."
+ ],
+ "sidecar_extra": {
+  "Manufacturer": "NIRx Medizintechnik GmbH",
+  "ManufacturersModelName": "NIRSport2"
+ },
+ "not_converted_note": "Behavioural trial tables sub-*/beh/*_task-encoding_events.csv and *_task-recall_events.csv (same sub- labels as this copy), the stimulus images, the montage files and the analysis code stay in the source repository. Manufacturer and model in nirs.json are taken from the paper (two NIRx NIRSport2 systems); the source sidecar named the file format instead.",
+ "known_gaps": [
+  "the dataset_description.json inside the source archive is a template (licence CC0, placeholder DOI and funding); this copy uses the licence stated by the OSF repository (CC-BY-4.0)"
+ ]
+}

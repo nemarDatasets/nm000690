@@ -1,0 +1,45 @@
+{
+ "id": "osf_z7kw3",
+ "cid": "osf:z7kw3",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 1074,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 703,
+   "warning:JSON_KEY_RECOMMENDED": 334,
+   "warning:TSV_ADDITIONAL_COLUMNS_UNDEFINED": 37
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 37,
+  "ok": 37,
+  "data_exact": 37,
+  "n_times_ok": 37,
+  "time_equal": 37,
+  "mne_ok": 37
+ },
+ "events": {
+  "expected": 53318,
+  "tsv": 53318,
+  "src_stim_rows": 53318,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 37
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 228,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 228,
+ "bytes": 1098542099,
+ "subjects": 37,
+ "hours": 31.593,
+ "verdict": "GATE_OK",
+ "reasons": []
+}

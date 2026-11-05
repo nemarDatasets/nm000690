@@ -1,0 +1,9 @@
+Paper: Neurocognitive dynamics and behavioral differences of symmetry and asymmetry processing in working memory: insights from fNIRS
+DOI: https://doi.org/10.1038/s41598-024-84988-8
+Journal / year: Scientific Reports 2025
+File: 10.1038_s41598-024-84988-8.pdf (sha256 52cdaacddf6bb1eb41bcc3b2bca4e9acb30cf5231eb3d08a0b2407365737a568, 6600727 bytes)
+Downloaded from: https://www.researchsquare.com/article/rs-3931057/latest.pdf (final URL https://assets-eu.researchsquare.com/files/rs-3931057/v1/eecf1f77-a3b1-4bf7-9599-e5ac68548cba.pdf?c=1739203772)
+Version: acceptedVersion
+Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
+Source of the licence statement: OpenAlex work https://openalex.org/W4407275924 location https://doi.org/10.21203/rs.3.rs-3931057/v1 field "license" = 'cc-by'; retrieved 2026-11-05T11:12:41Z.
+The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.
