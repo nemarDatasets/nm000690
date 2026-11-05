@@ -1,10 +1,37 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS of symmetry and asymmetry processing in visual working memory (Sztuka and Kühn 2025)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 37 healthy participants performing a visual working memory task involving symmetric and asymmetric stimuli at two memory loads. It supports investigation of the neurocognitive dynamics and behavioral differences of symmetry and asymmetry processing in working memory. The data are a BIDS-NIRS (SNIRF) conversion of the public OSF release, with event annotations for the encoding, delay and recall phases.",
+  "methods_description": "fNIRS was recorded with two NIRx NIRSport2 systems at wavelengths of 760 and 850 nm while participants performed a visual working memory task (svwm) with symmetric and asymmetric displays of different set sizes. Optode positions are given in an MNI/template 3D space. Signals were converted to SNIRF without filtering or resampling, and events were taken from the source events.tsv files.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Izabela Maria Sztuka": {},
     "Simone Kühn": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "working memory"
+    },
+    {
+      "term": "symmetry"
+    },
+    {
+      "term": "asymmetry"
+    },
+    {
+      "term": "Visual Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014796"
+    },
+    {
+      "term": "SNIRF"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17605/osf.io/z7kw3",
@@ -27,43 +54,36 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Symmetry and Visual Working Memory (SVWM)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "1.02 GB (38 files)"
+    "1.97 GB (136 files)"
   ],
   "formats": [
+    ".PNG",
+    ".R",
+    ".bib",
+    ".cff",
+    ".ipynb",
     ".json",
+    ".m",
+    ".mat",
+    ".md",
+    ".pdf",
+    ".png",
+    ".pptx",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tiff",
+    ".tpl",
+    ".tsv",
+    ".txt",
+    ".xlsx",
+    ".zip"
   ],
-  "description": "This dataset contains fNIRS recordings from 37 healthy participants performing a visual working memory task with symmetric and asymmetric stimuli at two memory loads. Data are provided in BIDS-NIRS format (SNIRF) with event annotations for stimulus display, delay, and correct or incorrect recall. It supports investigation of the neurocognitive dynamics and behavioral differences in symmetry and asymmetry processing in working memory.",
-  "methods_description": "Data were acquired with two NIRx NIRSport2 systems at wavelengths of 760 and 850 nm. Participants performed an encoding and recall working memory task (task-svwm) with symmetric and asymmetric patterns at set sizes of 2 and 4. Optode positions are given in an MNI/template 3D space. The SNIRF files were converted to BIDS without filtering, resampling, or cropping.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "working memory"
-    },
-    {
-      "term": "symmetry"
-    },
-    {
-      "term": "visual perception"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "SNIRF"
-    }
-  ],
-  "source_hash": "d1b6dd2c7dfd1d35a7e0039e5233d0a0f0f7a6d3cbfd00d62d302c8dca33c504"
+  "source_hash": "257e471a70200d4f46ad5e399f05f7c91dcfac6d882c0804c46cc6c690c7f450"
 }
