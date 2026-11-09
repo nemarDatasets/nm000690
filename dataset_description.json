@@ -25,5 +25,8 @@
       "URL": "https://doi.org/10.17605/OSF.IO/Z7KW3"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41598-024-84988-8)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41598-024-84988-8).",
+  "EthicsApprovals": [
+    "the study was approved by the Local Psychological Ethics Board at the University Medical Center Hamburg-Eppendorf (LPEK-0326)"
+  ]
 }

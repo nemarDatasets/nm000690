@@ -1,3 +1,10 @@
+1.0.3
+  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit a7633689b135; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
+  - sourcedata/paper/ added: 10.1038_s41598-024-84988-8.txt (CC-BY).
+  - dataset_description.json: EthicsApprovals added (only fields that were missing).
+  - *_nirs.json: NIRSPlacementScheme added to 37 sidecar files (descriptive fields stated by the paper); no value from the data changed.
+  - README Known issues: 1 disagreement(s) between the paper and the data recorded; the data were kept.
+
 1.0.2
   - sourcedata/osf_z7kw3/ unchanged (97 files).
   - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
