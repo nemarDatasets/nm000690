@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of symmetry and asymmetry processing in visual working memory (Sztuka and Kühn 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 37 healthy adults performing a spatial visual working memory task with symmetrical and asymmetrical stimuli. Data were acquired with two NIRx NIRSport2 systems (760/850 nm, 116 channels) covering prefrontal and posterior parietal regions, and are provided in BIDS-NIRS (SNIRF) format with event annotations. The study examines neurocognitive dynamics and behavioral differences in symmetry versus asymmetry processing in working memory.",
-  "methods_description": "fNIRS was recorded with two NIRx NIRSport2 systems (32 sources, 46 detectors, 16 short-distance detectors, 116 channels) at about 5.08 Hz using 760 and 850 nm wavelengths. Participants performed a visual working memory encoding and recall task with 288 trials of symmetric and asymmetric stimuli at two set sizes. The montage followed the 10-20 system and covered the prefrontal and posterior parietal cortex.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 37 healthy adults performing a spatial visual working memory task with symmetrical and asymmetrical stimuli. Data were acquired with two NIRx NIRSport2 systems (760/850 nm, 116 channels) and are provided in BIDS-NIRS (SNIRF) format. It supports investigation of the neurocognitive dynamics and behavioral differences of symmetry and asymmetry processing in working memory.",
+  "methods_description": "Participants completed a visual working memory task (288 trials) with symmetrical and asymmetrical stimuli at two memory loads while fNIRS was recorded with two NIRx NIRSport2 systems (32 sources, 46 detectors, 16 short-distance detectors, 760/850 nm, ~5.08 Hz) covering prefrontal and posterior parietal regions. Recordings were converted to SNIRF/BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,18 +18,18 @@
       "term": "working memory"
     },
     {
-      "term": "visual working memory"
+      "term": "symmetry"
     },
     {
-      "term": "symmetry processing"
+      "term": "asymmetry"
+    },
+    {
+      "term": "visual working memory"
     },
     {
       "term": "Prefrontal Cortex",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
-    },
-    {
-      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -85,5 +85,10 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "f4e2ccda6f347baf1361a658653cff778766ba8bb78e6bd008823b60a976e573"
+  "funding_references": [
+    {
+      "funder_name": "Max Planck Institute for Human Development"
+    }
+  ],
+  "source_hash": "9cbf74a3d5c89d027f6e07f728937c7cb7c281f24a96c7737a0070f9b29dbe3e"
 }
