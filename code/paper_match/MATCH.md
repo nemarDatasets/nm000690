@@ -2,7 +2,7 @@
 
 - Paper: Izabela Maria Sztuka (first author) (2025). Neurocognitive dynamics and behavioral differences of symmetry and asymmetry processing in working memory: insights from fNIRS. Scientific Reports. https://doi.org/10.1038/s41598-024-84988-8
 - Association: confirmed (data statement: optode setup and materials on OSF (Sztuka, 2024) = record z7kw3 'SVWM' / deposit ReferencesAndLinks https://doi.org/10.17605/osf.io/z7kw3 and ht [...]; N: 43 recruited, 37 in behavioural analysis, 26 in fNIRS analysis / deposit 37 sub-* folders, 37 snirf (included_nirs marks the 26); task: spatial visual working memory for symmetrical vs asymmetrical stimuli, 288 trials / deposit TaskName svwm; device: two NIRx NIRSport2 (32x32), 760/850 nm, 5.08 Hz, 116 channels, 16 short detectors / deposit NIRx NIRSport2; 5.08626 Hz; 32 sources, 46 detectors; 116 pa [...]; authors: Sztuka I.M. (first author), Kühn S. / deposit Authors: Izabela Maria Sztuka; Simone Kühn).
-- Match made by the facts lane against commit a7633689b135d2afc00ca24e3008611fe1fdba39; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit a7633689b135 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
