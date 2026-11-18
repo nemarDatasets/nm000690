@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during spatial visual working memory for symmetrical and asymmetrical stimuli in adults (Sztuka and Kühn 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 37 healthy adults performing a spatial visual working memory task with symmetrical and asymmetrical stimuli. Recordings were acquired with two NIRx NIRSport2 systems (760/850 nm, 116 channels) and are provided in BIDS-NIRS format with SNIRF files and event annotations. The data support investigation of neurocognitive dynamics and behavioral differences in symmetry versus asymmetry processing in working memory.",
-  "methods_description": "fNIRS was recorded with two NIRx NIRSport2 systems (32 sources, 46 detectors, 116 channels including 16 short detectors) at 760 and 850 nm with a sampling rate of about 5.08 Hz. Participants completed 288 trials of a spatial visual working memory task with symmetrical and asymmetrical stimuli. Montage was placed relative to the 10-20 system covering prefrontal and posterior parietal regions.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 37 healthy adults performing a spatial visual working memory task with symmetrical and asymmetrical stimuli. Data were acquired with two NIRx NIRSport2 systems (760/850 nm, 116 channels, including short-separation detectors) and are provided in BIDS-NIRS (SNIRF) format with event annotations. The data support investigation of neurocognitive dynamics of symmetry and asymmetry processing in working memory, with 26 participants used in the original fNIRS analysis.",
+  "methods_description": "Participants performed a spatial visual working memory task (288 trials) with symmetrical and asymmetrical stimuli at two memory loads. fNIRS was recorded with two NIRx NIRSport2 systems (32 sources, 46 detectors, 116 channels, 16 short detectors) at about 5.08 Hz using 760 and 850 nm wavelengths, with a montage covering prefrontal and posterior parietal regions relative to the 10-20 system.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,18 +18,18 @@
       "term": "working memory"
     },
     {
-      "term": "symmetry processing"
+      "term": "spatial visual working memory"
     },
     {
-      "term": "spatial visual working memory"
+      "term": "symmetry"
+    },
+    {
+      "term": "asymmetry"
     },
     {
       "term": "Prefrontal Cortex",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
-    },
-    {
-      "term": "near-infrared spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -90,5 +90,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "c3c53d12f8d76d97d078fb8d7956d553b56456b79120f636d693616be175c6cd"
+  "source_hash": "17102e9e91fc761edd44bbec1b2eebdbd6e7827efc7b8349d360e2ec7c185a1b"
 }
