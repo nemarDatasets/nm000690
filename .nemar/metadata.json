@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during spatial visual working memory for symmetrical and asymmetrical stimuli in adults (Sztuka and Kühn 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 37 healthy adults performing a spatial visual working memory task with symmetrical and asymmetrical stimuli. Data were acquired with two NIRx NIRSport2 systems (760/850 nm, 116 channels, including short-separation detectors) and are provided in BIDS-NIRS (SNIRF) format with event annotations. The data support investigation of neurocognitive dynamics of symmetry and asymmetry processing in working memory, with 26 participants used in the original fNIRS analysis.",
-  "methods_description": "Participants performed a spatial visual working memory task (288 trials) with symmetrical and asymmetrical stimuli at two memory loads. fNIRS was recorded with two NIRx NIRSport2 systems (32 sources, 46 detectors, 116 channels, 16 short detectors) at about 5.08 Hz using 760 and 850 nm wavelengths, with a montage covering prefrontal and posterior parietal regions relative to the 10-20 system.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 37 healthy adults performing a spatial visual working memory task with symmetrical and asymmetrical stimuli. Data were acquired with two NIRx NIRSport2 systems (760/850 nm) and are provided in BIDS-NIRS format with SNIRF files and event annotations. The dataset supports investigation of the neurocognitive dynamics of symmetry and asymmetry processing in working memory, with 26 participants used in the original fNIRS analysis.",
+  "methods_description": "Participants performed a spatial visual working memory task (288 trials) with symmetrical and asymmetrical stimuli at different set sizes. fNIRS was recorded with two NIRx NIRSport2 systems (32 sources, 46 detectors, 116 channels, 16 short-separation detectors) at 760 and 850 nm with a sampling rate of about 5.08 Hz, covering prefrontal and posterior parietal regions.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,18 +18,18 @@
       "term": "working memory"
     },
     {
-      "term": "spatial visual working memory"
-    },
-    {
       "term": "symmetry"
     },
     {
-      "term": "asymmetry"
+      "term": "spatial visual working memory"
     },
     {
       "term": "Prefrontal Cortex",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
+      "term": "near-infrared spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -90,5 +90,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "17102e9e91fc761edd44bbec1b2eebdbd6e7827efc7b8349d360e2ec7c185a1b"
+  "source_hash": "6b108d07f7ab75c0082a3575b4c1075bf7c839c12bcc60ee019cfbf1b69fdd27"
 }
