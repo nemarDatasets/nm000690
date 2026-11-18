@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during spatial visual working memory for symmetrical and asymmetrical stimuli in adults (Sztuka and Kühn 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 37 healthy adults performing a spatial visual working memory task with symmetrical and asymmetrical stimuli. Data were acquired with two NIRx NIRSport2 systems (760/850 nm) and are provided in BIDS-NIRS format with SNIRF files and event annotations. The dataset supports investigation of the neurocognitive dynamics of symmetry and asymmetry processing in working memory, with 26 participants used in the original fNIRS analysis.",
-  "methods_description": "Participants performed a spatial visual working memory task (288 trials) with symmetrical and asymmetrical stimuli at different set sizes. fNIRS was recorded with two NIRx NIRSport2 systems (32 sources, 46 detectors, 116 channels, 16 short-separation detectors) at 760 and 850 nm with a sampling rate of about 5.08 Hz, covering prefrontal and posterior parietal regions.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 37 healthy adults performing a spatial visual working memory task with symmetrical and asymmetrical stimuli. Recordings were made with two NIRx NIRSport2 systems (760/850 nm) and cover prefrontal and posterior parietal regions. The data are converted to BIDS-NIRS (SNIRF) and include event annotations for the encoding, delay and recall conditions.",
+  "methods_description": "Recordings used two NIRx NIRSport2 systems (32 sources, 116 channels including 16 short-separation detectors) at 760 and 850 nm, sampled at about 5.08 Hz. Participants completed 288 trials of a spatial visual working memory task with symmetrical and asymmetrical stimuli at two memory loads. Optode positions follow a montage relative to the 10-20 system.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,7 +18,7 @@
       "term": "working memory"
     },
     {
-      "term": "symmetry"
+      "term": "symmetry processing"
     },
     {
       "term": "spatial visual working memory"
@@ -29,7 +29,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -90,5 +90,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "6b108d07f7ab75c0082a3575b4c1075bf7c839c12bcc60ee019cfbf1b69fdd27"
+  "source_hash": "5e69e33e3014255083da52c63359ffdb138ab98afad72a35a30e202e7a7ffe1f"
 }
