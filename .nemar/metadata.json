@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS during spatial visual working memory for symmetrical and asymmetrical stimuli in adults (Sztuka and Kühn 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 37 healthy adults performing a spatial visual working memory task with symmetrical and asymmetrical stimuli. Recordings were made with two NIRx NIRSport2 systems (760/850 nm) and cover prefrontal and posterior parietal regions. The data are converted to BIDS-NIRS (SNIRF) and include event annotations for the encoding, delay and recall conditions.",
-  "methods_description": "Recordings used two NIRx NIRSport2 systems (32 sources, 116 channels including 16 short-separation detectors) at 760 and 850 nm, sampled at about 5.08 Hz. Participants completed 288 trials of a spatial visual working memory task with symmetrical and asymmetrical stimuli at two memory loads. Optode positions follow a montage relative to the 10-20 system.",
+  "title": "Symmetry and Visual Working Memory (SVWM)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 37 healthy adults performing a spatial visual working memory task with symmetrical and asymmetrical stimuli. Data were acquired with two NIRx NIRSport2 systems (760/850 nm, 116 channels, including short-separation detectors) and are provided in BIDS-NIRS (SNIRF) format with event annotations. The dataset supports investigation of the neurocognitive dynamics and behavioral differences between symmetry and asymmetry processing in working memory.",
+  "methods_description": "fNIRS was recorded with two NIRx NIRSport2 systems (32 sources, 46 detectors, 16 short detectors, 760 and 850 nm, about 5.08 Hz) covering the prefrontal and posterior parietal cortex. Participants completed 288 trials of a spatial visual working memory task with symmetrical and asymmetrical stimuli at two memory loads. Of 43 recruited participants, 37 were included in the behavioural analysis and 26 in the fNIRS analysis.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,15 +18,13 @@
       "term": "working memory"
     },
     {
-      "term": "symmetry processing"
+      "term": "symmetry"
     },
     {
-      "term": "spatial visual working memory"
+      "term": "visual working memory"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+      "term": "prefrontal cortex"
     },
     {
       "term": "SNIRF"
@@ -88,7 +86,8 @@
     ".tsv",
     ".txt",
     ".xlsx",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "5e69e33e3014255083da52c63359ffdb138ab98afad72a35a30e202e7a7ffe1f"
+  "source_hash": "f7d282d63a49dc5c932f762989932442c5a7f2973f0fff34ef3be690b35cf53c"
 }
