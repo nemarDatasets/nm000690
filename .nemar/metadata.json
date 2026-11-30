@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Symmetry and Visual Working Memory (SVWM)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 37 adults performing a spatial visual working memory task with symmetrical and asymmetrical stimuli. Data were acquired with two NIRx NIRSport2 systems (760/850 nm) and are provided in BIDS-NIRS format (SNIRF). The data accompany a study of the neurocognitive dynamics and behavioral differences of symmetry and asymmetry processing in working memory.",
-  "methods_description": "fNIRS was recorded with two NIRx NIRSport2 systems (32 sources, 116 channels including 16 short-separation detectors, wavelengths 760 and 850 nm, about 5.08 Hz). Participants completed 288 trials of a spatial visual working memory task with symmetrical and asymmetrical stimuli. 26 of the 37 recordings were used in the published fNIRS analysis.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from adults performing a spatial visual working memory task with symmetrical and asymmetrical stimuli. It includes 37 participants recorded with two NIRx NIRSport2 systems at 760 and 850 nm, and 26 of them were used in the associated paper's fNIRS analysis. The data are a BIDS-NIRS (SNIRF) conversion of the public OSF release. They support investigation of the neurocognitive dynamics and behavioral differences of symmetry and asymmetry processing in working memory.",
+  "methods_description": "Participants performed a spatial visual working memory task with symmetrical and asymmetrical stimuli (288 trials). Data were recorded with two NIRx NIRSport2 systems (32 sources, 46 detectors, 116 channels, 16 short detectors) at 760 and 850 nm and a sampling rate of about 5.08 Hz. The montage was placed relative to the 10-20 system over prefrontal and posterior parietal regions. Recordings were converted to BIDS-NIRS (SNIRF) without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,7 +29,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "spatial cognition"
+      "term": "near-infrared spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -85,5 +85,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "28deffc9ada62f00cac403d64df449bbbd184be04344b17862fd015a73b33651"
+  "source_hash": "4886ead9bfa47870611ffcdafa767ca8f85ba7dc4f10e2fc966650506b9759ab"
 }
