@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "SVWM (Sztuka et al., 2024)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 37 healthy adults performing a spatial visual working memory task with symmetrical and asymmetrical stimuli at memory loads of 2 or 4 items. The data are organized in BIDS-NIRS format with SNIRF recordings, event markers, and optode coordinates. The dataset supports investigation of the neurocognitive and behavioral processes involved in handling symmetry and asymmetry in working memory.",
-  "methods_description": "Data were acquired with two NIRx NIRSport2 systems (LED sources, avalanche photodiode detectors, 760 and 850 nm) using Aurora software, at about 5.08 Hz. The setup comprised 32 sources, 46 detectors and 116 source-detector pairs, 16 of them short-separation. After a ~5 minute closed-eye baseline, participants completed 4 blocks of 72 trials of a visual working memory task. Each trial showed 2 or 4 abstract patterns for 250 ms, followed by a 2 s delay and a probe, and participants answered by mouse click. Markers were sent through Lab Streaming Layer.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of 37 healthy adults performing a spatial visual working memory task with symmetrical and asymmetrical abstract patterns at memory loads of 2 or 4 items. The dataset is organized in BIDS-NIRS format with SNIRF files, event markers, and optode positions. It supports investigation of the neurocognitive and behavioral processes underlying symmetry and asymmetry processing in working memory.",
+  "methods_description": "Data were acquired with two NIRx NIRSport2 systems (LED sources, avalanche photodiode detectors, 760 and 850 nm) at about 5.09 Hz, using 32 sources, 46 detectors and 116 source-detector pairs including 16 short-separation channels. Each participant completed a ~5 minute closed-eyes baseline followed by 4 blocks of 72 trials. Each trial had a jittered inter-trial interval, a 250 ms display of 2 or 4 patterns, a 2 s delay, and a probe answered by a mouse click. Event markers were sent via Lab Streaming Layer.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -53,6 +53,11 @@
       "identifier": "https://nemar.org/dataset/nm000690",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.17605/OSF.IO/Z7KW3",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "funding_references": [
@@ -60,9 +65,8 @@
       "funder_name": "Max Planck Society"
     },
     {
-      "funder_name": "European Research Council",
-      "award_number": "101086188",
-      "award_title": "ERC-2022-CoG-BrainScape"
+      "funder_name": "European Union",
+      "award_number": "ERC-2022-CoG-BrainScape-101086188"
     }
   ],
   "resource_type_general": "Dataset",
@@ -89,5 +93,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "669120d3805a6fd2c59f2b8078fc3ecd4b41c8d4139b7bfa0c1fd6694a8a1d43"
+  "source_hash": "146e13ebfcd08f6d25b754a4544f42cce07f13c137a151b730388858983da41b"
 }
