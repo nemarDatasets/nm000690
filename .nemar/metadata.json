@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Symmetry and Visual Working Memory (SVWM)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from adults performing a spatial visual working memory task with symmetrical and asymmetrical stimuli. It includes 37 participants recorded with two NIRx NIRSport2 systems at 760 and 850 nm, and 26 of them were used in the associated paper's fNIRS analysis. The data are a BIDS-NIRS (SNIRF) conversion of the public OSF release. They support investigation of the neurocognitive dynamics and behavioral differences of symmetry and asymmetry processing in working memory.",
-  "methods_description": "Participants performed a spatial visual working memory task with symmetrical and asymmetrical stimuli (288 trials). Data were recorded with two NIRx NIRSport2 systems (32 sources, 46 detectors, 116 channels, 16 short detectors) at 760 and 850 nm and a sampling rate of about 5.08 Hz. The montage was placed relative to the 10-20 system over prefrontal and posterior parietal regions. Recordings were converted to BIDS-NIRS (SNIRF) without filtering or resampling.",
+  "title": "SVWM (Sztuka et al., 2024)",
+  "description": "This dataset contains continuous-wave fNIRS recordings (31.59 hours in total) of 37 healthy adults who performed a spatial visual working memory task with symmetrical and asymmetrical stimuli. The recordings were made with two NIRx NIRSport2 systems at 760 and 850 nm and are raw amplitudes in SNIRF format; 26 of the 37 participants were used in the fNIRS analysis of the associated paper (Sztuka and Kuehn, Scientific Reports, 2025). The data are the authors' BIDS-NIRS release in the OSF project SVWM (doi:10.17605/OSF.IO/Z7KW3), with event markers per recording.",
+  "methods_description": "Participants performed a spatial visual working memory task (4 blocks of 72 trials; 2 or 4 displayed patterns, symmetrical or asymmetrical probe) after a baseline with closed eyes of about 5 minutes. Data were recorded with two NIRx NIRSport2 systems at 760 and 850 nm and a sampling rate of 5.08626 Hz: 32 sources, 46 detectors (16 of them short-separation) and 116 source-detector pairs (232 channels), with the montage over the whole head planned on the 10-20 system. The files are raw amplitudes as released by the authors, without filtering or resampling in this deposit.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -56,7 +56,10 @@
   ],
   "funding_references": [
     {
-      "funder_name": "Max Planck Institute for Human Development"
+      "funder_name": "Max Planck Society"
+    },
+    {
+      "funder_name": "European Union (ERC-2022-CoG-BrainScape-101086188)"
     }
   ],
   "resource_type_general": "Dataset",

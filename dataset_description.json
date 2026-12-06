@@ -1,5 +1,5 @@
 {
-  "Name": "Symmetry and Visual Working Memory (SVWM)",
+  "Name": "SVWM (Sztuka et al., 2024)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -8,7 +8,7 @@
     "Simone Kühn"
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.17605/osf.io/z7kw3",
+    "https://doi.org/10.17605/OSF.IO/Z7KW3",
     "https://doi.org/10.1038/s41598-024-84988-8"
   ],
   "GeneratedBy": [
@@ -16,21 +16,23 @@
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "f39c2bb7ec",
       "CodeURL": "https://github.com/nemarDatasets/nm000690/tree/main/code",
-      "Description": "Conversion of the public release to BIDS-NIRS"
+      "Description": "Reorganisation of the authors' BIDS-NIRS release (rawdata.zip of the OSF project): SNIRF files and sidecars copied, participant and recording metadata edited as listed in README and CHANGES"
     }
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.17605/osf.io/z7kw3",
-      "URL": "https://doi.org/10.17605/OSF.IO/Z7KW3"
+      "DOI": "doi:10.17605/OSF.IO/Z7KW3",
+      "URL": "https://doi.org/10.17605/OSF.IO/Z7KW3",
+      "Version": "OSF projects have no version number; files retrieved 2026-11-04, last modified 2024-03-13 on OSF (checksums in sourcedata/osf_z7kw3/MANIFEST.tsv)"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41598-024-84988-8).",
+  "HowToAcknowledge": "Please cite the original data release (Sztuka, I. M. (2024). SVWM. OSF. https://doi.org/10.17605/OSF.IO/Z7KW3) and the associated paper (Sztuka, I. M. & Kühn, S. (2025). Neurocognitive dynamics and behavioral differences of symmetry and asymmetry processing in working memory: insights from fNIRS. Scientific Reports. https://doi.org/10.1038/s41598-024-84988-8).",
   "EthicsApprovals": [
     "the study was approved by the Local Psychological Ethics Board at the University Medical Center Hamburg-Eppendorf (LPEK-0326)"
   ],
   "Funding": [
-    "Max Planck Institute for Human Development"
+    "This work was funded by the Max Planck Society.",
+    "Funded by the European Union (ERC-2022-CoG-BrainScape-101086188)."
   ],
-  "Version": "1.0.15"
+  "Version": "1.0.16"
 }

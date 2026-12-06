@@ -1,1 +1,83 @@
 path	bytes	reason_classes
+Wiki images/Graphic Abstract SVWM.png	740829	removed: image
+main/auxiliary/AtlasViewer_OptodePosition.xlsx	13346	replaced: spreadsheet converted to a .tsv text file (auxiliary/AtlasViewer_OptodePosition.tsv)
+main/auxiliary/SVWM_preregistration.pdf	189579	removed: document
+main/auxiliary/montage/Redundant_channels_deleted.PNG	59638	removed: image
+main/auxiliary/montage/SVWM_montage.PNG	213321	removed: image
+main/auxiliary/montage/SVWM_montage.pdf	580872	removed: document
+main/auxiliary/montage/SVWM_montage.pptx	213578	removed: office document
+main/auxiliary/montage/Standard.tpl	1137	removed: file format the identifier screen cannot read
+main/auxiliary/montage/With_redundant_channels.PNG	63650	removed: image
+main/rawdata.zip	1012474956	omitted: redundant archive of the converted recordings (the converted files are in sub-*)
+main/stimuli/A18_1.tiff	474	removed: stimulus image
+main/stimuli/A18_10.tiff	414	removed: stimulus image
+main/stimuli/A18_11.tiff	426	removed: stimulus image
+main/stimuli/A18_12.tiff	510	removed: stimulus image
+main/stimuli/A18_13.tiff	462	removed: stimulus image
+main/stimuli/A18_14.tiff	462	removed: stimulus image
+main/stimuli/A18_15.tiff	450	removed: stimulus image
+main/stimuli/A18_16.tiff	450	removed: stimulus image
+main/stimuli/A18_17.tiff	486	removed: stimulus image
+main/stimuli/A18_18.tiff	426	removed: stimulus image
+main/stimuli/A18_19.tiff	390	removed: stimulus image
+main/stimuli/A18_2.tiff	426	removed: stimulus image
+main/stimuli/A18_20.tiff	510	removed: stimulus image
+main/stimuli/A18_21.tiff	498	removed: stimulus image
+main/stimuli/A18_22.tiff	510	removed: stimulus image
+main/stimuli/A18_23.tiff	450	removed: stimulus image
+main/stimuli/A18_24.tiff	450	removed: stimulus image
+main/stimuli/A18_25.tiff	390	removed: stimulus image
+main/stimuli/A18_26.tiff	438	removed: stimulus image
+main/stimuli/A18_27.tiff	486	removed: stimulus image
+main/stimuli/A18_28.tiff	510	removed: stimulus image
+main/stimuli/A18_29.tiff	450	removed: stimulus image
+main/stimuli/A18_3.tiff	426	removed: stimulus image
+main/stimuli/A18_30.tiff	414	removed: stimulus image
+main/stimuli/A18_31.tiff	450	removed: stimulus image
+main/stimuli/A18_32.tiff	462	removed: stimulus image
+main/stimuli/A18_33.tiff	414	removed: stimulus image
+main/stimuli/A18_34.tiff	438	removed: stimulus image
+main/stimuli/A18_35.tiff	438	removed: stimulus image
+main/stimuli/A18_36.tiff	462	removed: stimulus image
+main/stimuli/A18_4.tiff	462	removed: stimulus image
+main/stimuli/A18_5.tiff	414	removed: stimulus image
+main/stimuli/A18_6.tiff	450	removed: stimulus image
+main/stimuli/A18_7.tiff	438	removed: stimulus image
+main/stimuli/A18_8.tiff	474	removed: stimulus image
+main/stimuli/A18_9.tiff	414	removed: stimulus image
+main/stimuli/SD9_1.tiff	438	removed: stimulus image
+main/stimuli/SD9_10.tiff	438	removed: stimulus image
+main/stimuli/SD9_11.tiff	462	removed: stimulus image
+main/stimuli/SD9_12.tiff	462	removed: stimulus image
+main/stimuli/SD9_2.tiff	378	removed: stimulus image
+main/stimuli/SD9_3.tiff	378	removed: stimulus image
+main/stimuli/SD9_4.tiff	462	removed: stimulus image
+main/stimuli/SD9_5.tiff	462	removed: stimulus image
+main/stimuli/SD9_6.tiff	438	removed: stimulus image
+main/stimuli/SD9_7.tiff	438	removed: stimulus image
+main/stimuli/SD9_8.tiff	510	removed: stimulus image
+main/stimuli/SD9_9.tiff	438	removed: stimulus image
+main/stimuli/SH9_1.tiff	438	removed: stimulus image
+main/stimuli/SH9_10.tiff	414	removed: stimulus image
+main/stimuli/SH9_11.tiff	534	removed: stimulus image
+main/stimuli/SH9_12.tiff	390	removed: stimulus image
+main/stimuli/SH9_13.tiff	510	removed: stimulus image
+main/stimuli/SH9_14.tiff	438	removed: stimulus image
+main/stimuli/SH9_15.tiff	462	removed: stimulus image
+main/stimuli/SH9_16.tiff	414	removed: stimulus image
+main/stimuli/SH9_17.tiff	462	removed: stimulus image
+main/stimuli/SH9_18.tiff	462	removed: stimulus image
+main/stimuli/SH9_2.tiff	438	removed: stimulus image
+main/stimuli/SH9_3.tiff	486	removed: stimulus image
+main/stimuli/SH9_4.tiff	510	removed: stimulus image
+main/stimuli/SH9_5.tiff	486	removed: stimulus image
+main/stimuli/SH9_6.tiff	390	removed: stimulus image
+main/stimuli/SH9_7.tiff	534	removed: stimulus image
+main/stimuli/SH9_8.tiff	342	removed: stimulus image
+main/stimuli/SH9_9.tiff	486	removed: stimulus image
+main/stimuli/SV9_1.tiff	462	removed: stimulus image
+main/stimuli/SV9_2.tiff	390	removed: stimulus image
+main/stimuli/SV9_3.tiff	462	removed: stimulus image
+main/stimuli/SV9_4.tiff	462	removed: stimulus image
+main/stimuli/SV9_5.tiff	510	removed: stimulus image
+main/stimuli/SV9_6.tiff	414	removed: stimulus image

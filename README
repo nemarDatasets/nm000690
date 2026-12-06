@@ -1,84 +1,65 @@
-# Symmetry and Visual Working Memory (SVWM)
+# SVWM (Sztuka et al., 2024)
 
-fNIRS during spatial visual working memory for symmetrical and asymmetrical stimuli in adults (Sztuka and Kühn 2025).
-
-[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1038%2Fs41598--024--84988--8-blue)](https://doi.org/10.1038/s41598-024-84988-8)
-
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
-
-## Original description (repository metadata, shortened)
-
-Neurocognitive Dynamics and Behavioral Differences of Symmetry and Asymmetry Processing in Working Memory: Insights from
+Functional near-infrared spectroscopy (fNIRS) recordings of 37 healthy adults who performed a spatial visual working memory task with symmetrical and asymmetrical stimuli, in BIDS-NIRS format with SNIRF recordings (31.59 hours in total).
 
 ## Source
 
-- Repository: osf (osf:z7kw3)
-- Dataset DOI: https://doi.org/10.17605/osf.io/z7kw3
-- URL: https://doi.org/10.17605/OSF.IO/Z7KW3
-- Creators (repository metadata): Sztuka, Izabela Maria
-- Publication year: 2024
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
-- Associated paper: doi:10.1038/s41598-024-84988-8 (Neurocognitive dynamics and behavioral differences of symmetry and asymmetry processing in working memory: insights from fNIRS) [paper link (confirmed, repo;reverse)]
+- Upstream record: "SVWM" by Izabela Maria Sztuka, Open Science Framework (OSF) project z7kw3, DOI https://doi.org/10.17605/OSF.IO/Z7KW3, published 2024. The OSF record is a project without a version number; the file list of the record has not changed since the files were retrieved on 2026-11-04 (most recent file change on OSF: 2024-03-13). The DataCite record names one creator, Izabela Maria Sztuka. The record title is shorter than 25 characters, so the name of this dataset adds the first author and the year of the record.
+- The release is the authors' own BIDS-NIRS folder `rawdata` (stored in the OSF file `main/rawdata.zip`, 37 participants, 37 SNIRF recordings) together with the experiment and analysis code of the project. Its `dataset_description.json` lists Izabela Maria Sztuka and Simone Kühn as authors, which are the Authors named here; the paper has the same two authors.
+- Associated paper: Sztuka, I. M. & Kühn, S. (2025). Neurocognitive dynamics and behavioral differences of symmetry and asymmetry processing in working memory: insights from fNIRS. Scientific Reports. https://doi.org/10.1038/s41598-024-84988-8. The paper's data availability statement names the OSF record above as the location of the data.
+- Licence of the record (DataCite rights list): Creative Commons Attribution 4.0 International (CC-BY-4.0, https://creativecommons.org/licenses/by/4.0/legalcode). This dataset is distributed under the same licence; the full text is in LICENSE and the note on its origin in sourcedata/LICENCE-source.txt.
+- The OSF project description repeats the title of the paper. The authors' README (sourcedata/osf_z7kw3/main/README.md) describes the project as a study of "the neurocognitive and behavioral processes in handling symmetry and asymmetry within working memory" with fNIRS and behavioural data.
 
-## Contents of this copy
+## What the dataset contains
 
-- Recordings converted: 37 of 37 selected (snirf files in the release); subjects: 37; total duration: 31.593 h.
-- fNIRS recording files found by the census, by format: {'snirf': 37}. Only the snirf files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 75, 'tiff': 72, 'png': 4, 'm': 3, 'ipynb': 2, 'pdf': 2, 'ds_store': 1, '': 1, 'cff': 1, 'bib': 1, 'py': 1, 'r': 1, 'xlsx': 1, 'mat': 1, 'tpl': 1, 'pptx': 1}. They stay available from the source repository.
-- Behavioural trial tables sub-*/beh/*_task-encoding_events.csv and *_task-recall_events.csv (same sub- labels as this copy), the stimulus images, the montage files and the analysis code stay in the source repository. Manufacturer and model in nirs.json are taken from the paper (two NIRx NIRSport2 systems); the source sidecar named the file format instead.
-- Tasks (BIDS task labels): svwm.
-- Wavelengths (census, nm): 760; 850.
-- Signal type: channels.tsv type/units/status of 37 runs are those stated by the source BIDS channels.tsv (the SNIRF dataType is kept as exported by the authors).
+- 37 participants (sub-05 to sub-47, with the gaps 12, 15, 32, 39, 41 and 43 in the numbering of the source release), one session, one fNIRS recording each: 37 recordings, 31.59 hours in total (46.7 to 57.2 minutes per recording, mean 51.2 minutes). The recording durations are the RecordingDuration values of the sidecars; the SNIRF time vectors agree with them.
+- The paper reports that 43 healthy right-handed adults were recruited, that 3 of them stopped during the procedure and 3 were excluded for poor task performance (37 participants in the behavioural analysis), and that 26 of the 37 were used in the fNIRS analysis because of signal quality. This dataset holds the fNIRS recordings of all 37 participants of the behavioural analysis. The column `included_nirs` of participants.tsv marks the 26 participants (yes) who were used in the paper's fNIRS analysis and the 11 who were not (no); all 37 recordings are deposited. The recordings of the 6 recruited participants who are not among the 37 are not part of the release.
+- participants.tsv: age (18 to 44 years), sex (17 F, 20 M), handedness (all r), included_beh, included_nirs and head_size (cm), copied from the authors' participants.csv (the source column `hand` is called `handedness` here). The paper gives 17 females and ages 18 to 44 for the 37 participants of the behavioural analysis, and 11 females and ages 18 to 44 for the 26 of the fNIRS analysis; the table agrees.
+- One task label, `svwm`, the authors' own name for the task (Symmetry and Visual Working Memory). Before the task each participant had a baseline with closed eyes of about 5 minutes, ended by a sound (the paper: "The sound was played after 5 minutes"; marker Baseline), after which the task follows: 4 blocks of 72 trials (288 trials). In each trial a cross is shown for 2, 4, 6, 8 or 10 s (inter-trial interval, marker Jitter), 2 or 4 abstract black-and-white patterns are displayed for 250 ms (markers display2 and display4, half of them symmetrical), a 2 s maintenance phase follows (marker delay), and a probe matching one of the patterns is shown, to which the participant answers by clicking with the mouse on the location where the pattern appeared (10 s response window). The design crosses the symmetry of the probe (symmetrical, asymmetrical) with the load (2 or 4 displayed items). The task description is in the TaskDescription field of every *_nirs.json; the key from event names to conditions is below.
+- Acquisition (paper, Methods): two NIRx NIRSport2 systems (16 x 16, a 32 x 32 setup) with LED sources and avalanche photodiode detectors at 760 nm and 850 nm, acquired with NIRx Aurora software. The files list 32 sources and 46 detectors, 116 source-detector pairs (232 channels, one per pair and wavelength), 16 of the pairs being short-separation channels (source-detector distance below 15 mm in the optode coordinates: 8.6 mm at most) and 100 long channels (29.8 mm at least). The paper states 116 channels, 16 short-separation detectors and 32 detectors besides them; the 46 detectors of the files differ from the 32 of the paper and are kept as released.
+- Sampling rate: 5.08626 Hz in every recording (the paper gives 5.08 Hz).
+- Signals: continuous-wave amplitude (channel type NIRSCWAMPLITUDE). channels.tsv gives the unit V as in the authors' channels.tsv; the SNIRF files themselves do not state a data unit. All 8,584 channels are marked `good`, as in the authors' release: no channel is flat (no channel with constant values), none contains missing values, and the quality exclusion of the paper (participants with poor signal in more than 20% of all channels were excluded from the fNIRS analysis) is not applied to the files, it is only reflected in `included_nirs`. The paper also states that ECG, oxygen saturation and photoplethysmography were recorded with the NIRxWings module; the SNIRF files of the release contain no auxiliary channels, so none are deposited.
+- Optode positions: optodes.tsv and coordsystem.json are copied from the authors' release; the coordinates are the same in all 37 recordings. The coordinate system is declared as CapTrak in metres, as in the authors' coordsystem.json; the paper says the positions were planned in NIRSite on the 10-20 system with coordinates identified in MNI space.
+- Events: one events.tsv per recording (53,318 events in all) with the columns onset (s), duration (always 0, the source records marker onsets only), trial_type, value and sample. The markers were sent by the experiment script through Lab Streaming Layer and are the authors' marker list (sourcedata/osf_z7kw3/main/code/experiment/events.txt); task-svwm_events.json lists the values and names that are documented there. Key to the names (value in brackets): Baseline (1), Jitter (2), display2 (3) and display4 (4) for the display of 2 or 4 patterns, delay (5), Asymmetry2 (6), Symmetry2 (7), Asymmetry4 (8) and Symmetry4 (9) for the probe by symmetry and number of displayed items, then the answer to the probe with the suffix correct (10 to 13), noresponse (14 to 17), falsepositive (18 to 21) or incorrect (22 to 25). The authors' variable key for their behavioural tables (README of the authors' `rawdata` folder, inside the OSF file rawdata.zip) describes NA as "no answer (10s timeout)", and the paper describes false positives as participants selecting other previously displayed locations; the authors do not state that the markers use exactly these definitions and do not define "incorrect" more closely. One marker with value 0 and the name null occurs once in the release (sub-14, before the Baseline marker); it is not documented by the authors and is kept as it is. The onset and sample columns are those of the authors' events.tsv (the onsets differ from the stim onsets stored in the SNIRF files by up to 0.1 s); onset and sample/5.08626 differ by up to 0.14 s, because the authors' onsets correspond to a sampling rate of about 5.0865 Hz while the SNIRF time vector runs at 5.08626 Hz.
+- The sidecars *_nirs.json carry, besides the values of the authors' release, the manufacturer and model from the paper (NIRx Medizintechnik GmbH, NIRSport2; the authors' sidecar gave the file format SNIRF as manufacturer), the placement scheme from the paper, and the task description.
 
-## Participants
+## Preprocessing
 
-- participants.tsv lists the 37 converted subjects. Columns age, sex, handedness, included_beh, included_nirs, head_size come from the source participants.tsv or the recording file headers (37 subjects).
-- Columns age (years), sex (F/M), handedness (R/L/A), included_beh, included_nirs and head_size (cm) are copied from the source rawdata/participants.csv; their meaning is defined in the source rawdata/participants.json.
-- included_nirs marks the 26 subjects used in the paper's fNIRS analysis; this copy holds all 37 recordings released (31.6 h), which is why the census lists 26 subjects / 22.14 h from the paper.
-- Census value, population: Healthy (source: paper (gold)).
+- The signals are raw amplitudes: this is a raw dataset (DatasetType raw). The data are continuous-wave amplitudes at the acquisition sampling rate; neither the SNIRF files, nor the paper, nor the authors' README state any filter applied at acquisition or export, so SoftwareFilters is n/a (not stated). The only filtering named in the paper (a 0.03 Hz high-pass filter in the general linear model) and the steps listed in the authors' README for their analysis (conversion to optical density, scalp coupling index, motion artifact correction, conversion to haemoglobin concentrations) belong to the authors' analysis of the data and were not applied to the files. The authors' channels.tsv contained the columns low_cutoff (0.0) and high_cutoff (2.5432 Hz, which is half the sampling rate); they describe no acquisition filter and are not carried over.
+- The authors converted their recordings to BIDS with MNE-BIDS (authors' README, section on fNIRS data analysis); the deposit starts from that BIDS release, not from the NIRx files.
 
-## Conversion
+## What was done in this deposit
 
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 at conversion and later set to 1 January of the recording year (see CHANGES; set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 37 of 37 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- The 37 SNIRF files were copied from main/rawdata.zip; the data, the time vectors, the probe and the event (stim) data of each were compared with the file in the archive and are identical. In the metadata tags of each file the SubjectID was set to the participant number (source value of the form sub_5), the source tag `sex` was removed, and the MeasurementDate was set to 1 January of the recording year (every file now reads 2023-01-01); the time of day (MeasurementTime) was left as it is. The day and month of the recording dates are not in this deposit (CHANGES 1.0.12).
+- events.tsv files and the unchanged coordsystem.json of the source were copied; channels.tsv lost the columns low_cutoff, high_cutoff, description and sampling_frequency (see Preprocessing; the sampling rate is in the sidecar); optodes.tsv coordinates are the source positions rounded to 6 significant digits; the sidecar fields listed above were set. participants.tsv and participants.json come from the authors' participants.csv and participants.json with the level descriptions added.
+- Participant labels are the numbers of the source release; no label was changed, and no participant crosswalk is included.
+- In version 1.0.16 the redundant archive and files that the identifier screen cannot read were removed (see below), and so were working files that described an earlier state of the tree (the review, gate and wave records and the deposit scripts formerly in code/review, code/track2, code/paper_match, code/pipeline and code/summary.json) and the derivative derivatives/fnirs-montage (optode positions mapped to a template head, whose README used internal project names); the recordings and their optode positions were not touched. The converter that built the tree is in code/conversion.
 
-## Optode positions
+## What is not in this deposit
 
-- Positions stored in the source files were kept as they are (dimensions seen: [3]); coordsystem.json carries the coordinate system stated by the source BIDS coordsystem.json.
-- Census position class: (a) MNI / template 3D.
+- sourcedata/osf_z7kw3/main/rawdata.zip (1.0 GB), the authors' BIDS folder as a ZIP archive, is omitted: the identifier screen could not read it, and the recordings and sidecars it holds are in sub-*. It also holds files that are not part of this deposit: the behavioural tables sub-*/beh/*_task-encoding_events.csv and *_task-recall_events.csv (trial-by-trial stimuli and responses of each participant), the per-participant scans.tsv with recording dates, and the authors' README and dataset_description.json. Those stay in the OSF record, which can be cited by the DOI above.
+- Stimulus images, montage pictures, a pre-registration PDF and a PowerPoint file of the OSF project were removed earlier because the identifier screen treats images and documents as unreadable (CHANGES 1.0.12); the AtlasViewer optode table is kept as a .tsv text file instead of the .xlsx, and one AtlasViewer template file (Standard.tpl, a format the screen cannot read) was removed in 1.0.16. sourcedata/osf_z7kw3/EXCLUDED.tsv lists each of these files with its size and the reason; sourcedata/osf_z7kw3/MANIFEST.tsv lists all 97 files of the release with their checksums as downloaded, so it also names the files that are no longer present, and files edited after the download no longer match their checksum.
+- The PDF of the paper is not included; sourcedata/paper/10.1038_s41598-024-84988-8.txt is a plain-text copy of the open-access (CC-BY) Research Square preprint version of the paper (not the published Scientific Reports text; its PDF ligatures are damaged in places), and the paper is cited by its DOI. The ethics sentence quoted below reads the same in the published version.
+- No derivative data (haemoglobin concentrations, epochs, montage in template space) are included.
 
-## Events
+## Files in the tree
 
-- 53318 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- For 37 runs the source BIDS events.tsv was copied as is (it is the curated event list).
-- Condition labels found by the census: Jitter; delay; display4; display2; Symmetry4; Asymmetry2; Asymmetry4; Symmetry2; Symmetry2correct; Asymmetry2correct; Asymmetry4incorrect; Symmetry4incorrect.
+- sub-*/nirs/: for each of the 37 participants one SNIRF recording, its nirs.json, channels.tsv, events.tsv, optodes.tsv and coordsystem.json.
+- participants.tsv, participants.json, task-svwm_events.json, dataset_description.json, CHANGES, LICENSE.
+- sourcedata/: the retrieved files of the OSF record (sourcedata/README explains what is there), the licence note and the plain-text copy of the paper.
+- code/conversion/: the converter that wrote this tree (version f39c2bb7ec). It reads main/rawdata.zip of the OSF record, which is no longer in sourcedata/; to re-run it, download that file from the OSF record and put it into the folder sourcedata/osf_z7kw3/main/ (code/README). code/qc/ holds the unit and channel checks of the recordings and code/processing/ an optional MNE-based processing script (its outputs are not included).
 
-## Known gaps
+## Discrepancies between the sources
 
-- the dataset_description.json inside the source archive is a template (licence CC0, placeholder DOI and funding); this copy uses the licence stated by the OSF repository (CC-BY-4.0).
+- Number of detectors: 46 in the files, 32 (long-distance detectors) plus 16 short-separation detectors in the paper.
+- Software: the paper names NIRx Aurora v2021.9.0.12, the authors' README names Aurora 2019.4.
+- Break between blocks: the paper states a 30-second break between blocks, the authors' README lists a "15-second IBI" among the changes of the 2023 version of the experiment.
+- Funding: the paper's acknowledgements state funding by the Max Planck Society and its funding statement the European Union (ERC-2022-CoG-BrainScape-101086188); both are listed in dataset_description.json.
 
-## Source data, code and quality checks (version 1.0.2)
+## Ethics and consent
 
-- sourcedata/osf_z7kw3/: the original release files as downloaded, except for the de-identification edits listed in CHANGES (recording dates in the files and archives listed there set to 1 January of the recording year; images, documents and editor debris removed; spreadsheets converted to .tsv text) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 3 outlier recordings.
-- sourcedata/paper/10.1038_s41598-024-84988-8.txt: plain text of the open-access paper (CC-BY; see sourcedata/paper/LICENSE.txt). The PDF is not included in this copy; the paper is cited by DOI.
+The paper (Methods, Participants) states: "the study was approved by the Local Psychological Ethics Board at the University Medical Center Hamburg-Eppendorf (LPEK-0326)". The same passage states that all participants gave written, informed consent. This sentence is the EthicsApprovals value of dataset_description.json; the authors' own dataset_description.json in the release gives the approval in different words and the same approval number.
 
-## Paper and verification
+## Citation
 
-- Paper: Izabela Maria Sztuka (first author) (2025). Neurocognitive dynamics and behavioral differences of symmetry and asymmetry processing in working memory: insights from fNIRS. Scientific Reports. https://doi.org/10.1038/s41598-024-84988-8
-- Association with this dataset: confirmed (data statement: optode setup and materials on OSF (Sztuka, 2024) = record z7kw3 'SVWM' / deposit ReferencesAndLinks https://doi.org/10.17605/osf.io/z7kw3 and ht [...]; N: 43 recruited, 37 in behavioural analysis, 26 in fNIRS analysis / deposit 37 sub-* folders, 37 snirf (included_nirs marks the 26); task: spatial visual working memory for symmetrical vs asymmetrical stimuli, 288 trials / deposit TaskName svwm; device: two NIRx NIRSport2 (32x32), 760/850 nm, 5.08 Hz, 116 channels, 16 short detectors / deposit NIRx NIRSport2; 5.08626 Hz; 32 sources, 46 detectors; 116 pa [...]; authors: Sztuka I.M. (first author), Kühn S. / deposit Authors: Izabela Maria Sztuka; Simone Kühn).
-- Checked against this deposit at commit a7633689b135 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.1038_s41598-024-84988-8.txt (CC-BY; see sourcedata/paper/LICENSE.txt). The PDF is not included.
-- Agrees (11): device.make (NIRx); device.model (NIRSport2); device.wavelengths_nm (760, 850); device.sampling_rate_hz (5.08); placement.n_sources (32); placement.n_channels (116); participants.n (37); participants.age_mean (29); participants.age_sd (8); participants.age_range (18, 44); participants.age_unit (years).
-- Filled in from the paper (2): NIRSPlacementScheme = montage relative to the 10-20 system, over whole brain, prefrontal cortex (dlPFC, OFC, mPFC, vlPFC), posterior parietal [...] in *_nirs.json (37 files) (doi:10.1038/s41598-024-84988-8, page 7, paragraph 32; rule: descriptive); EthicsApprovals = the study was approved by the Local Psychological Ethics Board at the University Medical Center Hamburg-Eppendorf (LPEK- [...] in dataset_description.json (doi:10.1038/s41598-024-84988-8, page 5, paragraph 20).
-- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (6): placement.sd_distance_mm (30, 8); placement.regions (whole brain, prefrontal cortex (dlPFC, OFC, mPFC, vlPFC), posterior parietal cor [...]); device.short_separation (yes); device.n_short (16); device.short_distance_mm (8); participants.population (adults).
-- Disagrees (1): placement.n_detectors: deposit 46, paper 32. The data were kept; see Known issues.
-- Ethics (paper): "the study was approved by the Local Psychological Ethics Board at the University Medical Center Hamburg-Eppendorf (LPEK-0326)" (doi:10.1038/s41598-024-84988-8, page 5, paragraph 20); consent: "All participants provided written, informed consent to participate in the study.".
-
-## Known issues
-
-- Paper/report check, placement.n_detectors: the paper states 32 (doi:10.1038/s41598-024-84988-8, page 7, paragraph 32); the deposited data show 46 (match note: plus 16 short-separation detectors (2 bundles); the files list 46 detectors). The data were kept as released (raw data are the reference).
+Please cite the original data release, Sztuka, I. M. (2024). SVWM. OSF. https://doi.org/10.17605/OSF.IO/Z7KW3, and the paper, Sztuka, I. M. & Kühn, S. (2025), https://doi.org/10.1038/s41598-024-84988-8. The authors' README encourages people who plan to reuse the experiment or the data to contact the author beforehand; this is a request, not a condition of the licence.

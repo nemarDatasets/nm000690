@@ -1,16 +1,75 @@
 {
   "onset": {
-    "Description": "Onset of the event relative to the first sample of the SNIRF time vector (SNIRF stim onsets minus time[0])",
+    "Description": "Onset of the event in seconds from the start of the recording, as written in the authors' events.tsv",
     "Units": "s"
   },
   "duration": {
-    "Description": "Duration of the event; n/a when the source marks onsets only",
+    "Description": "Duration of the event; 0.0 for every event because the authors' events.tsv records marker onsets only",
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Name of the event as in the authors' events.tsv; each name belongs to one marker value (see Levels). The marker list is the authors' code/experiment/events.txt, sent through Lab Streaming Layer by the experiment script. Names containing 2 or 4 refer to the number of displayed items (display 2 or display 4); Symmetry/Asymmetry to the symmetry of the probe; correct, incorrect, noresponse and falsepositive to the answer to the probe.",
+    "Levels": {
+      "null": "not documented upstream (the name given to marker value 0)",
+      "Baseline": "source name of marker value 1 (authors' events.txt: resting state)",
+      "Jitter": "source name of marker value 2 (authors' events.txt: jitter)",
+      "display2": "source name of marker value 3 (authors' events.txt: display 2)",
+      "display4": "source name of marker value 4 (authors' events.txt: display 4)",
+      "delay": "source name of marker value 5 (authors' events.txt: delay)",
+      "Asymmetry2": "source name of marker value 6 (authors' events.txt: n_disp2_probe_asym)",
+      "Symmetry2": "source name of marker value 7 (authors' events.txt: n_disp2_probe_sym)",
+      "Asymmetry4": "source name of marker value 8 (authors' events.txt: n_disp4_probe_asym)",
+      "Symmetry4": "source name of marker value 9 (authors' events.txt: n_disp4_probe_sym)",
+      "Asymmetry2correct": "source name of marker value 10 (authors' events.txt: n_disp2_probe_asym_correct)",
+      "Symmetry2correct": "source name of marker value 11 (authors' events.txt: n_disp2_probe_sym_correct)",
+      "Asymmetry4correct": "source name of marker value 12 (authors' events.txt: n_disp4_probe_asym_correct)",
+      "Symmetry4correct": "source name of marker value 13 (authors' events.txt: n_disp4_probe_sym_correct)",
+      "Asymmetry2noresponse": "source name of marker value 14 (authors' events.txt: n_disp2_probe_asym_noresponse)",
+      "Symmetry2noresponse": "source name of marker value 15 (authors' events.txt: n_disp2_probe_sym_noresponse)",
+      "Asymmetry4noresponse": "source name of marker value 16 (authors' events.txt: n_disp4_probe_asym_noresponse)",
+      "Symmetry4noresponse": "source name of marker value 17 (authors' events.txt: n_disp4_probe_sym_noresponse)",
+      "Asymmetry2falsepositive": "source name of marker value 18 (authors' events.txt: n_disp2_probe_asym_falsepositive)",
+      "Symmetry2falsepositive": "source name of marker value 19 (authors' events.txt: n_disp2_probe_sym_falsepositive)",
+      "Asymmetry4falsepositive": "source name of marker value 20 (authors' events.txt: n_disp4_probe_asym_falsepositive)",
+      "Symmetry4falsepositive": "source name of marker value 21 (authors' events.txt: n_disp4_probe_sym_falsepositive)",
+      "Asymmetry2incorrect": "source name of marker value 22 (authors' events.txt: n_disp2_probe_asym_incorrect)",
+      "Symmetry2incorrect": "source name of marker value 23 (authors' events.txt: n_disp2_probe_sym_incorrect)",
+      "Asymmetry4incorrect": "source name of marker value 24 (authors' events.txt: n_disp4_probe_asym_incorrect)",
+      "Symmetry4incorrect": "source name of marker value 25 (authors' events.txt: n_disp4_probe_sym_incorrect)"
+    }
   },
   "value": {
-    "Description": "Stimulus amplitude / marker value as stored in the source file"
+    "Description": "Marker value as recorded in the SNIRF stim data (third column) and in the source events.tsv; the meaning of each value is the one in the authors' code/experiment/events.txt",
+    "Levels": {
+      "0": "not documented upstream (marker value 0 occurs once in the release, in sub-14, before the Baseline marker)",
+      "1": "marker 1 of the authors' events.txt: resting state",
+      "2": "marker 2 of the authors' events.txt: jitter",
+      "3": "marker 3 of the authors' events.txt: display 2",
+      "4": "marker 4 of the authors' events.txt: display 4",
+      "5": "marker 5 of the authors' events.txt: delay",
+      "6": "marker 6 of the authors' events.txt: n_disp2_probe_asym",
+      "7": "marker 7 of the authors' events.txt: n_disp2_probe_sym",
+      "8": "marker 8 of the authors' events.txt: n_disp4_probe_asym",
+      "9": "marker 9 of the authors' events.txt: n_disp4_probe_sym",
+      "10": "marker 10 of the authors' events.txt: n_disp2_probe_asym_correct",
+      "11": "marker 11 of the authors' events.txt: n_disp2_probe_sym_correct",
+      "12": "marker 12 of the authors' events.txt: n_disp4_probe_asym_correct",
+      "13": "marker 13 of the authors' events.txt: n_disp4_probe_sym_correct",
+      "14": "marker 14 of the authors' events.txt: n_disp2_probe_asym_noresponse",
+      "15": "marker 15 of the authors' events.txt: n_disp2_probe_sym_noresponse",
+      "16": "marker 16 of the authors' events.txt: n_disp4_probe_asym_noresponse",
+      "17": "marker 17 of the authors' events.txt: n_disp4_probe_sym_noresponse",
+      "18": "marker 18 of the authors' events.txt: n_disp2_probe_asym_falsepositive",
+      "19": "marker 19 of the authors' events.txt: n_disp2_probe_sym_falsepositive",
+      "20": "marker 20 of the authors' events.txt: n_disp4_probe_asym_falsepositive",
+      "21": "marker 21 of the authors' events.txt: n_disp4_probe_sym_falsepositive",
+      "22": "marker 22 of the authors' events.txt: n_disp2_probe_asym_incorrect",
+      "23": "marker 23 of the authors' events.txt: n_disp2_probe_sym_incorrect",
+      "24": "marker 24 of the authors' events.txt: n_disp4_probe_asym_incorrect",
+      "25": "marker 25 of the authors' events.txt: n_disp4_probe_sym_incorrect"
+    }
+  },
+  "sample": {
+    "Description": "Sample index of the event in the recording, as written in the authors' events.tsv"
   }
 }

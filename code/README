@@ -1,10 +1,7 @@
-# code/ of this NEMAR deposit
+# code/ of this deposit
 
-- conversion/scripts/: the fnirs_bids converter exactly as it was at commit f39c2bb7ec (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/osf_z7kw3.json when one was used).
-- conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
-- conversion/run.sh: re-runs the conversion from sourcedata/osf_z7kw3/ into a new directory (python + requirements.txt).
-- pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
-- review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.
-- qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv); see qc/README. The PNG plots are not included; they can be regenerated with the conversion code.
-- processing/: config.py (MNE-BIDS-Pipeline-style settings) + fnirs_pipeline.py: one-command processing into derivatives/.
-- summary.json: conversion summary written by the converter.
+- conversion/scripts/: the converter that wrote this tree (version f39c2bb7ec; GeneratedBy in dataset_description.json), with this dataset's configuration conversion/scripts/fnirs_bids/configs/osf_z7kw3.json. The directory fnirs500/ holds the survey scripts of the same project; only fnirs_bids/ is used for this dataset.
+- conversion/inputs/: the file list, format and metadata records of the OSF release that the converter reads.
+- conversion/run.sh and conversion/reproduce.py: re-run the conversion into a new directory (python 3.12 and conversion/requirements.txt). The converter reads the authors' archive main/rawdata.zip, which is not in this deposit any more (see README, "What is not in this deposit"): download it from the OSF record https://doi.org/10.17605/OSF.IO/Z7KW3 and put it into the folder sourcedata/osf_z7kw3/main/ first. Metadata edits made after the conversion are listed in CHANGES.
+- qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv) of the 37 recordings, see qc/README. Its plots are not included.
+- processing/: config.py and fnirs_pipeline.py, an optional script that processes the recordings with MNE and MNE-BIDS into derivatives/fnirs-pipeline/ (not included in this deposit).

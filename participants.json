@@ -1,24 +1,39 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS subject label; the label is the participant number used in the source release (sub-05 ... sub-47; numbers 01-04, 12, 15, 32, 39, 41 and 43 are not in the release)"
   },
   "age": {
-    "Description": "Age as given in the source (participants.tsv, or the recording file header)",
-    "Units": "year"
+    "Description": "Age of the participant at time of testing, as given in the source participants.csv",
+    "Units": "years"
   },
   "sex": {
-    "Description": "Sex as given in the source"
+    "Description": "Sex as given in the source participants.csv",
+    "Levels": {
+      "F": "female",
+      "M": "male"
+    }
   },
   "handedness": {
-    "Description": "Handedness as given in the source"
+    "Description": "Handedness as given in the source participants.csv (column 'hand'); all participants were recruited as right-handed",
+    "Levels": {
+      "r": "right"
+    }
   },
   "included_beh": {
-    "Description": "included_beh as given in the source per-subject table or folder layout"
+    "Description": "Whether the participant was included in the behavioural analysis of the paper",
+    "Levels": {
+      "yes": "included"
+    }
   },
   "included_nirs": {
-    "Description": "included_nirs as given in the source per-subject table or folder layout"
+    "Description": "Whether the participant was included in the fNIRS analysis of the paper (the recording is deposited in either case)",
+    "Levels": {
+      "yes": "included in the paper's fNIRS analysis",
+      "no": "not included in the paper's fNIRS analysis"
+    }
   },
   "head_size": {
-    "Description": "head_size as given in the source per-subject table or folder layout"
+    "Description": "Head size of the participant, as given in the source participants.csv",
+    "Units": "cm"
   }
 }

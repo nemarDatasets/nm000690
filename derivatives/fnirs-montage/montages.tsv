@@ -1,2 +1,0 @@
-montage_id	tier	heuristic	method	n_recordings	hours	n_sources	n_detectors	n_channels	n_pairs	n_short_channels	sd_median_mm	fit_rms_mm	channels_table	representative_recording	state
-m31044e9ca5aa0163	T2	no	declared CapTrak head frame -> fsaverage MRI with the fsaverage head-MRI transform (mne.head_to_mni equivalent, no individual scaling)	37	31.5928	32	46	232	116	32	33.64	n/a	montages/m31044e9ca5aa0163_channels.tsv	sub-23/nirs/sub-23_task-svwm_nirs.snirf	ok

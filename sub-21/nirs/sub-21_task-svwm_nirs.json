@@ -1,5 +1,6 @@
 {
   "TaskName": "svwm",
+  "TaskDescription": "Spatial visual working memory task (delayed matching to sample) with symmetrical and asymmetrical stimuli, abbreviated SVWM by the authors. Before the task a baseline with closed eyes of about 5 minutes, ended by a sound, was recorded (marker Baseline). Then 4 blocks of 72 trials (288 trials) followed. Each trial: inter-trial interval with a fixation cross (2, 4, 6, 8 or 10 s), encoding of 2 or 4 abstract black-and-white patterns (250 ms; 50% symmetrical; one target and one or three distractors) at 12 possible screen locations, a 2000 ms maintenance phase, and a recall phase in which a probe matching one of the encoded patterns was shown and the participant clicked with the mouse where it had appeared (response window 10 s). Design: probe symmetry (symmetrical, asymmetrical) by load (2 or 4 displayed items). (Sztuka & Kühn 2025, Sci Rep, doi:10.1038/s41598-024-84988-8, Methods)",
   "SamplingFrequency": 5.08626,
   "NIRSChannelCount": 232,
   "NIRSSourceOptodeCount": 32,
