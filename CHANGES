@@ -1,3 +1,9 @@
+1.0.17 2026-12-11
+  - Name set to "Symmetry and Visual Working Memory (SVWM) Task Raw fNIRS Recordings" (descriptive conversion title naming task, modality and raw signal level; the upstream OSF project title "SVWM" at 10.17605/OSF.IO/Z7KW3 is cited separately in README).
+  - dataset_description.json: stripped the "doi:" prefix from SourceDatasets[0].DOI (now "10.17605/OSF.IO/Z7KW3"), aligned Authors with the sole OSF/DataCite dataset creator ("Izabela Maria Sztuka"), and expanded EthicsApprovals[0] to the full verbatim ethics sentence from Sztuka and Kühn (2025).
+  - sourcedata/osf_z7kw3/main/auxiliary/montage/Standard_probeInfo.mat removed from the working tree (text montage tables Standard_Channels.txt, Standard_Optodes.txt and AtlasViewer_OptodePosition.tsv retained); EXCLUDED.tsv, sourcedata/README and README updated.
+  - Added 4-file automated BIDS quality-control summary under derivatives/neuralreport/ tracked in regular Git via .gitattributes.
+
 1.0.16 2026-12-06
   - Name set to "SVWM (Sztuka et al., 2024)": the title of the OSF record is "SVWM", which is shorter than 25 characters, so the first author and the year of the record are appended (it was "Symmetry and Visual Working Memory (SVWM)").
   - sourcedata/osf_z7kw3/main/rawdata.zip removed (the identifier screen could not read the archive; the recordings and sidecars it holds are in sub-*). The behavioural tables and per-participant scans.tsv files inside it are not deposited. Also removed: sourcedata/subject_map.tsv (an identity list of participant numbers) and sourcedata/osf_z7kw3/main/auxiliary/montage/Standard.tpl (a format the identifier screen cannot read). EXCLUDED.tsv, sourcedata/README and README list what is left out.

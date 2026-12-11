@@ -1,14 +1,13 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "SVWM (Sztuka et al., 2024)",
+  "title": "Symmetry and Visual Working Memory (SVWM) Task Raw fNIRS Recordings",
   "description": "Functional near-infrared spectroscopy (fNIRS) recordings of 37 healthy adults performing a spatial visual working memory task with symmetrical and asymmetrical abstract patterns at memory loads of 2 or 4 items. The dataset is organized in BIDS-NIRS format with SNIRF files, event markers, and optode positions. It supports investigation of the neurocognitive and behavioral processes underlying symmetry and asymmetry processing in working memory.",
   "methods_description": "Data were acquired with two NIRx NIRSport2 systems (LED sources, avalanche photodiode detectors, 760 and 850 nm) at about 5.09 Hz, using 32 sources, 46 detectors and 116 source-detector pairs including 16 short-separation channels. Each participant completed a ~5 minute closed-eyes baseline followed by 4 blocks of 72 trials. Each trial had a jittered inter-trial interval, a 250 ms display of 2 or 4 patterns, a 2 s delay, and a probe answered by a mouse click. Event markers were sent via Lab Streaming Layer.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
-    "Izabela Maria Sztuka": {},
-    "Simone Kühn": {}
+    "Izabela Maria Sztuka": {}
   },
   "keywords": [
     {
@@ -84,7 +83,6 @@
     ".ipynb",
     ".json",
     ".m",
-    ".mat",
     ".md",
     ".py",
     ".sh",

@@ -8,6 +8,7 @@ main/auxiliary/montage/SVWM_montage.pdf	580872	removed: document
 main/auxiliary/montage/SVWM_montage.pptx	213578	removed: office document
 main/auxiliary/montage/Standard.tpl	1137	removed: file format the identifier screen cannot read
 main/auxiliary/montage/With_redundant_channels.PNG	63650	removed: image
+main/auxiliary/montage/Standard_probeInfo.mat	10735	removed: binary MATLAB file omitted from public BIDS tree
 main/rawdata.zip	1012474956	omitted: redundant archive of the converted recordings (the converted files are in sub-*)
 main/stimuli/A18_1.tiff	474	removed: stimulus image
 main/stimuli/A18_10.tiff	414	removed: stimulus image
