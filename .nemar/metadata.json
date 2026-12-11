@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Symmetry and Visual Working Memory (SVWM) Task Raw fNIRS Recordings",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of 37 healthy adults performing a spatial visual working memory task with symmetrical and asymmetrical abstract patterns at memory loads of 2 or 4 items. The dataset is organized in BIDS-NIRS format with SNIRF files, event markers, and optode positions. It supports investigation of the neurocognitive and behavioral processes underlying symmetry and asymmetry processing in working memory.",
-  "methods_description": "Data were acquired with two NIRx NIRSport2 systems (LED sources, avalanche photodiode detectors, 760 and 850 nm) at about 5.09 Hz, using 32 sources, 46 detectors and 116 source-detector pairs including 16 short-separation channels. Each participant completed a ~5 minute closed-eyes baseline followed by 4 blocks of 72 trials. Each trial had a jittered inter-trial interval, a 250 ms display of 2 or 4 patterns, a 2 s delay, and a probe answered by a mouse click. Event markers were sent via Lab Streaming Layer.",
+  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from 37 healthy adults performing a spatial visual working memory task with symmetrical and asymmetrical stimuli. The task crossed probe symmetry with memory load (2 or 4 items) across 4 blocks of 72 trials. Data are provided in BIDS-NIRS format as SNIRF files with events, channel and optode metadata, totalling 31.59 hours of recording.",
+  "methods_description": "Recordings used two NIRx NIRSport2 systems with LED sources and avalanche photodiode detectors at 760 and 850 nm, acquired with Aurora software at about 5.09 Hz. The montage had 116 source-detector pairs, including 16 short-separation channels. Each participant completed a ~5 minute eyes-closed baseline followed by 288 trials, with event markers sent via Lab Streaming Layer.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -12,9 +12,6 @@
   "keywords": [
     {
       "term": "fNIRS"
-    },
-    {
-      "term": "near-infrared spectroscopy"
     },
     {
       "term": "Memory, Short-Term",
@@ -29,7 +26,12 @@
       "term": "visual working memory"
     },
     {
-      "term": "SNIRF"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -52,11 +54,6 @@
       "identifier": "https://nemar.org/dataset/nm000690",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.17605/OSF.IO/Z7KW3",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
     }
   ],
   "funding_references": [
@@ -64,7 +61,7 @@
       "funder_name": "Max Planck Society"
     },
     {
-      "funder_name": "European Union",
+      "funder_name": "European Union (ERC)",
       "award_number": "ERC-2022-CoG-BrainScape-101086188"
     }
   ],
@@ -80,6 +77,7 @@
     ".R",
     ".bib",
     ".cff",
+    ".html",
     ".ipynb",
     ".json",
     ".m",
@@ -91,5 +89,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "146e13ebfcd08f6d25b754a4544f42cce07f13c137a151b730388858983da41b"
+  "source_hash": "7b4835d611d0645d1aa0d5b933add8b3ed88dbad64e3c2f821abb66690521b68"
 }
