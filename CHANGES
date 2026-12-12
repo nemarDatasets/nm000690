@@ -1,4 +1,4 @@
-1.0.17 2026-12-11
+1.0.17 2026-12-12
   - Name set to "Symmetry and Visual Working Memory (SVWM) Task Raw fNIRS Recordings" (descriptive conversion title naming task, modality and raw signal level; the upstream OSF project title "SVWM" at 10.17605/OSF.IO/Z7KW3 is cited separately in README).
   - dataset_description.json: stripped the "doi:" prefix from SourceDatasets[0].DOI (now "10.17605/OSF.IO/Z7KW3"), aligned Authors with the sole OSF/DataCite dataset creator ("Izabela Maria Sztuka"), and expanded EthicsApprovals[0] to the full verbatim ethics sentence from Sztuka and Kühn (2025).
   - sourcedata/osf_z7kw3/main/auxiliary/montage/Standard_probeInfo.mat removed from the working tree (text montage tables Standard_Channels.txt, Standard_Optodes.txt and AtlasViewer_OptodePosition.tsv retained); EXCLUDED.tsv, sourcedata/README and README updated.
