@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Symmetry and Visual Working Memory (SVWM) Task Raw fNIRS Recordings",
-  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from 37 healthy adults performing a spatial visual working memory task with symmetrical and asymmetrical stimuli. The task crossed probe symmetry with memory load (2 or 4 items) across 4 blocks of 72 trials. Data are provided in BIDS-NIRS format as SNIRF files with events, channel and optode metadata, totalling 31.59 hours of recording.",
-  "methods_description": "Recordings used two NIRx NIRSport2 systems with LED sources and avalanche photodiode detectors at 760 and 850 nm, acquired with Aurora software at about 5.09 Hz. The montage had 116 source-detector pairs, including 16 short-separation channels. Each participant completed a ~5 minute eyes-closed baseline followed by 288 trials, with event markers sent via Lab Streaming Layer.",
+  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from 37 healthy adults performing a spatial visual working memory task with symmetrical and asymmetrical abstract patterns. Each participant completed a closed-eyes baseline followed by 288 trials in 4 blocks, crossing probe symmetry with memory load (2 or 4 items). Data are provided in BIDS-NIRS format with SNIRF recordings (31.59 hours in total), together with events, optode positions, and participant metadata.",
+  "methods_description": "fNIRS was acquired with two NIRx NIRSport2 systems (LED sources, avalanche photodiode detectors, 760 and 850 nm) using Aurora software at 5.08626 Hz. The montage has 32 sources, 46 detectors and 116 source-detector pairs, including 16 short-separation channels. Event markers were sent via Lab Streaming Layer from the experiment script.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,6 +28,7 @@
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
@@ -54,6 +55,11 @@
       "identifier": "https://nemar.org/dataset/nm000690",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.17605/OSF.IO/Z7KW3",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "funding_references": [
@@ -61,7 +67,7 @@
       "funder_name": "Max Planck Society"
     },
     {
-      "funder_name": "European Union (ERC)",
+      "funder_name": "European Union",
       "award_number": "ERC-2022-CoG-BrainScape-101086188"
     }
   ],
@@ -89,5 +95,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "7b4835d611d0645d1aa0d5b933add8b3ed88dbad64e3c2f821abb66690521b68"
+  "source_hash": "ed5338a9542d36f4f723f93532667806ba76fd30278c375a2484510782330b4a"
 }
