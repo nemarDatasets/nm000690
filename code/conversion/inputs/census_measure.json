@@ -1,8 +1,8 @@
 {
  "cid": "osf:z7kw3",
- "code": "census-2026-11-04c",
- "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/osf/z7kw3",
- "time": "2026-11-04T14:09:23Z",
+ "code": "census-2026c",
+ "target_dir": "<PATH_TO_DATA>/osf/z7kw3",
+ "time": "2026",
  "recordings": [
   {
    "format": "snirf",

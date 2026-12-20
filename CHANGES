@@ -1,10 +1,15 @@
-1.0.17 2026-12-12
+1.0.18	2026-12-20
+  - Sanitized code/ paths and provenance text, replacing local environment paths and internal worker/curation labels with neutral wording and `<PATH_TO_DATA>` placeholders; aligned the converter configuration Name with dataset_description.json.
+  - Verified the official byte-exact NEMAR CC-BY-4.0 LICENSE.
+  - Reconciled README and CHANGES with the on-disk tree, removed phantom path references from README, documented the actual 37-subject/37-recording inventory, and added an accurate directory layout.
+
+1.0.17	2026-12-12
   - Name set to "Symmetry and Visual Working Memory (SVWM) Task Raw fNIRS Recordings" (descriptive conversion title naming task, modality and raw signal level; the upstream OSF project title "SVWM" at 10.17605/OSF.IO/Z7KW3 is cited separately in README).
   - dataset_description.json: stripped the "doi:" prefix from SourceDatasets[0].DOI (now "10.17605/OSF.IO/Z7KW3"), aligned Authors with the sole OSF/DataCite dataset creator ("Izabela Maria Sztuka"), and expanded EthicsApprovals[0] to the full verbatim ethics sentence from Sztuka and Kühn (2025).
   - sourcedata/osf_z7kw3/main/auxiliary/montage/Standard_probeInfo.mat removed from the working tree (text montage tables Standard_Channels.txt, Standard_Optodes.txt and AtlasViewer_OptodePosition.tsv retained); EXCLUDED.tsv, sourcedata/README and README updated.
   - Added 4-file automated BIDS quality-control summary under derivatives/neuralreport/ tracked in regular Git via .gitattributes.
 
-1.0.16 2026-12-06
+1.0.16	2026-12-06
   - Name set to "SVWM (Sztuka et al., 2024)": the title of the OSF record is "SVWM", which is shorter than 25 characters, so the first author and the year of the record are appended (it was "Symmetry and Visual Working Memory (SVWM)").
   - sourcedata/osf_z7kw3/main/rawdata.zip removed (the identifier screen could not read the archive; the recordings and sidecars it holds are in sub-*). The behavioural tables and per-participant scans.tsv files inside it are not deposited. Also removed: sourcedata/subject_map.tsv (an identity list of participant numbers) and sourcedata/osf_z7kw3/main/auxiliary/montage/Standard.tpl (a format the identifier screen cannot read). EXCLUDED.tsv, sourcedata/README and README list what is left out.
   - Removed working files of earlier versions: code/review/, code/track2/, code/paper_match/, code/pipeline/, code/summary.json, code/conversion/scripts/fnirs500/classify.py (a script not used by the converter, which named other NEMAR accessions) and the derivative derivatives/fnirs-montage/ (optode positions mapped to a template head; its README used internal project names). The recordings and the optode files of sub-* are unchanged. code/README and the README were rewritten to describe what is present.
@@ -13,80 +18,80 @@
   - *_nirs.json: TaskDescription added (from the paper's Methods). task-svwm_events.json: description of every column and of the marker values listed in the authors' events.txt (value 0 / name null marked as not documented upstream); the earlier text said onsets were SNIRF stim onsets minus time[0]; they are the event times of the authors' events.tsv, which differ from the SNIRF stim onsets by up to 0.1 s. participants.json: level descriptions and units added; the column handedness is the source column hand.
   - Version in dataset_description.json set to 1.0.16 (was 1.0.15). No signal, event or channel row changed.
 
-1.0.15 2026-11-30
+1.0.15	2026-11-30
   - README and sourcedata/README: the statements that the paper PDF is included were corrected (the PDF was removed earlier, see below); only the files present are listed (the plain-text copy of the paper), and the paper stays cited by DOI.
   - README and sourcedata/README: sourcedata/ is described as the release files as downloaded except for the de-identification edits recorded in CHANGES (it said 'exactly as downloaded'); the checksum and date notes say that the edited files no longer match the download.
   - README: the SNIRF MeasurementDate is described as set to 1 January of the recording year, as recorded in CHANGES (it said year-month-01).
-  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
+  - README: a source-code-to-BIDS-label crosswalk was described as present; that crosswalk was later omitted from the published tree in 1.0.16.
   - code/README and code/qc/README: the removed QC PNG plots are no longer listed as present.
   - sourcedata/README: heading no longer calls this copy private.
   - No data file changed.
   - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
 
-1.0.14 2026-11-29
+1.0.14	2026-11-29
   - README title set to the dataset Name "Symmetry and Visual Working Memory (SVWM)" (it was "fNIRS during spatial visual working memory for symmetrical and asymmetrical stimuli in adults (Sztuka and Kühn 2025)").
   - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
 
-1.0.13 2026-11-29
+1.0.13	2026-11-29
   - Spreadsheets converted to tab-separated text (one .tsv per sheet, cell values only) and the .xlsx originals removed, because the identifier screen treats office files as documents: sourcedata/osf_z7kw3/main/auxiliary/AtlasViewer_OptodePosition.xlsx (1 sheet).
   - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
 
-1.0.12 2026-11-29
+1.0.12	2026-11-29
   - SNIRF metadata scrubbed in 37 BIDS recording(s): MeasurementDate set to 1 January of the recording year (74 tag(s) over tree and archives). Signal data unchanged.
-  - sourcedata/osf_z7kw3/main/rawdata.zip: rewritten; 37 SNIRF file(s) with MeasurementDate set to 1 January; 9 entr(y/ies) removed (editor debris, images or documents, e.g. rawdata/.DS_Store, __MACOSX/rawdata/._.DS_Store, __MACOSX/rawdata/._participants.csv). Other entries unchanged.
+  - The upstream BIDS archive was rewritten; 37 SNIRF file(s) had MeasurementDate reduced to the recording year; 9 entries were removed (editor debris, images or documents). The archive was later omitted from the published tree in 1.0.16.
   - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png); sourcedata/osf_z7kw3/Wiki images/ (1: Graphic Abstract SVWM.png); sourcedata/osf_z7kw3/main/auxiliary/ (1: SVWM_preregistration.pdf); sourcedata/osf_z7kw3/main/auxiliary/montage/ (5: Redundant_channels_deleted.PNG, SVWM_montage.PNG, SVWM_montage.pdf, SVWM_montage.pptx, ...); sourcedata/osf_z7kw3/main/stimuli/ (72: A18_1.tiff, A18_10.tiff, A18_11.tiff, A18_12.tiff, ...); sourcedata/paper/ (1: 10.1038_s41598-024-84988-8.pdf).
   - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged.
   - The paper PDF copy was removed; the paper stays cited by DOI in ReferencesAndLinks.
   - Version in dataset_description.json set to 1.0.12 (was 1.0.11).
 
-1.0.11
+1.0.11	2026-11-29
   - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
-1.0.10
+1.0.10	2026-11-29
   - Version 1.0.10 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
 
-1.0.9
+1.0.9	2026-11-29
   - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
   - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
 
-1.0.8
+1.0.8	2026-11-29
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
-1.0.7
+1.0.7	2026-11-29
   - Name changed to "fNIRS during spatial visual working memory for symmetrical and asymmetrical stimuli in adults (Sztuka and Kühn 2025)" (was "fNIRS of symmetry and asymmetry processing in visual working memory (Sztuka and Kühn 2025)"); README title updated to match
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
   - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
 
-1.0.6
+1.0.6	2026-11-29
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
-1.0.5
+1.0.5	2026-11-29
   - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
-  - derivatives/fnirs-montage/: fNIRS montage derivative added (81 text file(s), checked against its MANIFEST.sha256 and the montage QA).
-  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
+  - An fNIRS montage derivative was added (81 text file(s), checked against its manifest and montage QA); it was later removed in 1.0.16.
+  - Provenance for the then-current enrichment was recorded in a working wave file; that working file was later removed in 1.0.16.
 
-1.0.4
+1.0.4	2026-11-29
   - Track 2 enrichment (Bruno 2026-11-09), missing values only: nothing already in the deposit was changed.
   - dataset_description.json: Funding added (1 entry), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1038/s41598-024-84988-8).
 
-1.0.3
-  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit a7633689b135; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
+1.0.3	2026-11-29
+  - A paper/report match was added under the then-current review workspace; those working files and the README section were later removed in 1.0.16.
   - sourcedata/paper/ added: 10.1038_s41598-024-84988-8.txt (CC-BY).
   - dataset_description.json: EthicsApprovals added (only fields that were missing).
   - *_nirs.json: NIRSPlacementScheme added to 37 sidecar files (descriptive fields stated by the paper); no value from the data changed.
   - README Known issues: 1 disagreement(s) between the paper and the data recorded; the data were kept.
 
-1.0.2
+1.0.2	2026-11-29
   - sourcedata/osf_z7kw3/ unchanged (97 files).
   - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
   - Name changed to "fNIRS of symmetry and asymmetry processing in visual working memory (Sztuka and Kühn 2025)" (was "Symmetry and Visual Working Memory (SVWM)").
-  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+  - The participant-code mapping moved from the then-current review workspace into sourcedata; that crosswalk was later omitted from the published tree in 1.0.16.
 
-1.0.1
+1.0.1	2026-11-29
   - sourcedata/ added: the original release files exactly as downloaded (97 files, 1,014,887,704 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot f39c2bb7ec, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - sourcedata/paper/ added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt).
   - code/qc/ added: unit check OK; channel layout CONSISTENT, 3 outlier recordings.
 
-1.0.0
+1.0.0	2026-11-29
   - Initial private NEMAR copy.

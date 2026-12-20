@@ -1,5 +1,5 @@
 {
- "name": "Symmetry and Visual Working Memory (SVWM)",
+ "name": "Symmetry and Visual Working Memory (SVWM) Task Raw fNIRS Recordings",
  "participants_csv": {
   "path": "main/rawdata.zip!rawdata/participants.csv",
   "id_col": "participant_id",

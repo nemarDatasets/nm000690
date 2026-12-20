@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-11T06:39:58+00:00",
+  "generated_at": "2026",
   "dataset_id": "cure_nm000690",
   "dataset_title": "Symmetry and Visual Working Memory (SVWM) Task Raw fNIRS Recordings",
   "modality": "fnirs",
@@ -227,7 +227,7 @@
       "cache_root": "215b1dbb92a2fc48",
       "complete": true
     },
-    "generated_at": "2026-12-11T06:39:52+00:00",
+    "generated_at": "2026",
     "invocation_id": "c99f019fb9914ad59f118a32eaa8e59f",
     "effective_query": "subject_index < 3",
     "projection": null,
@@ -255,7 +255,7 @@
       "extractor_prepare": {},
       "cluster": null,
       "mode": "cached",
-      "recorded_at": "2026-12-11T06:39:52+00:00",
+    "recorded_at": "2026",
       "context": {
         "study": "BidsFnirs",
         "task": null,

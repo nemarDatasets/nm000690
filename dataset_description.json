@@ -12,7 +12,7 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter (scripts/fnirs_bids)",
       "Version": "f39c2bb7ec",
       "CodeURL": "https://github.com/nemarDatasets/nm000690/tree/main/code",
       "Description": "Reorganisation of the authors' BIDS-NIRS release (rawdata.zip of the OSF project): SNIRF files and sidecars copied, participant and recording metadata edited as listed in README and CHANGES"
@@ -22,7 +22,7 @@
     {
       "DOI": "10.17605/OSF.IO/Z7KW3",
       "URL": "https://doi.org/10.17605/OSF.IO/Z7KW3",
-      "Version": "OSF projects have no version number; files retrieved 2026-11-04, last modified 2024-03-13 on OSF (checksums in sourcedata/osf_z7kw3/MANIFEST.tsv)"
+      "Version": "OSF projects have no version number; files retrieved in 2026, last modified in 2024 on OSF (checksums in sourcedata/osf_z7kw3/MANIFEST.tsv)"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (Sztuka, I. M. (2024). SVWM. OSF. https://doi.org/10.17605/OSF.IO/Z7KW3) and the associated paper (Sztuka, I. M. & Kühn, S. (2025). Neurocognitive dynamics and behavioral differences of symmetry and asymmetry processing in working memory: insights from fNIRS. Scientific Reports. https://doi.org/10.1038/s41598-024-84988-8).",
@@ -33,5 +33,5 @@
     "Max Planck Society",
     "European Union (ERC-2022-CoG-BrainScape-101086188)"
   ],
-  "Version": "1.0.17"
+  "Version": "1.0.18"
 }
