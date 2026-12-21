@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Symmetry and Visual Working Memory (SVWM) Task Raw fNIRS Recordings",
-  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from 37 healthy adults performing a spatial visual working memory task with symmetrical and asymmetrical abstract patterns. Each participant completed a closed-eyes baseline followed by 288 trials in 4 blocks, crossing probe symmetry with memory load (2 or 4 items). Data are provided in BIDS-NIRS format with SNIRF recordings (31.59 hours in total), together with events, optode positions, and participant metadata.",
-  "methods_description": "fNIRS was acquired with two NIRx NIRSport2 systems (LED sources, avalanche photodiode detectors, 760 and 850 nm) using Aurora software at 5.08626 Hz. The montage has 32 sources, 46 detectors and 116 source-detector pairs, including 16 short-separation channels. Event markers were sent via Lab Streaming Layer from the experiment script.",
+  "title": "SVWM (Sztuka, 2024) (osf:z7kw3)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of 37 healthy adults performing a spatial visual working memory task with symmetrical and asymmetrical abstract patterns. The dataset is provided in BIDS-NIRS format with SNIRF files, covering about 31.6 hours of recordings, and includes event markers, optode positions and participant information. All 37 participants of the associated paper's behavioural analysis are deposited; 26 of them were used in the paper's fNIRS analysis because of signal quality, as flagged in the included_nirs column of participants.tsv. The dataset supports investigation of the neurocognitive and behavioral processing of symmetry and asymmetry in working memory. Authorship follows the OSF/DataCite dataset record (Izabela Maria Sztuka as sole creator); Simone Kühn, co-author of the associated paper (Sztuka & Kühn, 2025), is credited via the associated paper and the acknowledgement note but is not listed as a dataset creator in the source record.",
+  "methods_description": "Data were acquired with two NIRx NIRSport2 systems (LED sources, avalanche photodiode detectors, 760 and 850 nm, 5.09 Hz) with 116 source-detector pairs including 16 short-separation channels. Each participant completed a 5-minute closed-eye baseline followed by 4 blocks of 72 trials of a visual working memory task with 2 or 4 displayed patterns (250 ms display, 2 s delay, mouse-click response). Event markers were sent via Lab Streaming Layer.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,25 +14,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "Memory, Short-Term",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
-    },
-    {
-      "term": "symmetry"
+      "term": "functional near-infrared spectroscopy"
     },
     {
       "term": "visual working memory"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "symmetry"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "asymmetry"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -55,11 +49,6 @@
       "identifier": "https://nemar.org/dataset/nm000690",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.17605/OSF.IO/Z7KW3",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
     }
   ],
   "funding_references": [
@@ -95,5 +84,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "ed5338a9542d36f4f723f93532667806ba76fd30278c375a2484510782330b4a"
+  "source_hash": "56ea961530e0db02e4fd351faa5b02182fc4d05d889ac98ef9177e1b24a0b4ba"
 }
