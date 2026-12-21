@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026",
   "dataset_id": "cure_nm000690",
-  "dataset_title": "Symmetry and Visual Working Memory (SVWM) Task Raw fNIRS Recordings",
+  "dataset_title": "SVWM (Sztuka, 2024) (osf:z7kw3)",
   "modality": "fnirs",
   "wrapper_class": "BidsFnirs",
   "tier": "light",

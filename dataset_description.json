@@ -1,5 +1,5 @@
 {
-  "Name": "Symmetry and Visual Working Memory (SVWM) Task Raw fNIRS Recordings",
+  "Name": "SVWM (Sztuka, 2024) (osf:z7kw3)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -25,7 +25,7 @@
       "Version": "OSF projects have no version number; files retrieved in 2026, last modified in 2024 on OSF (checksums in sourcedata/osf_z7kw3/MANIFEST.tsv)"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (Sztuka, I. M. (2024). SVWM. OSF. https://doi.org/10.17605/OSF.IO/Z7KW3) and the associated paper (Sztuka, I. M. & Kühn, S. (2025). Neurocognitive dynamics and behavioral differences of symmetry and asymmetry processing in working memory: insights from fNIRS. Scientific Reports. https://doi.org/10.1038/s41598-024-84988-8).",
+  "HowToAcknowledge": "Please cite the original data release (Sztuka, I. M. (2024). SVWM. OSF. https://doi.org/10.17605/OSF.IO/Z7KW3) and the associated paper (Sztuka, I. M. & K\u00fchn, S. (2025). Neurocognitive dynamics and behavioral differences of symmetry and asymmetry processing in working memory: insights from fNIRS. Scientific Reports. https://doi.org/10.1038/s41598-024-84988-8).",
   "EthicsApprovals": [
     "In all procedures, we adhered to the declaration of Helsinki, and the study was approved by the Local Psychological Ethics Board at the University Medical Center Hamburg-Eppendorf (LPEK-0326)."
   ],
@@ -33,5 +33,5 @@
     "Max Planck Society",
     "European Union (ERC-2022-CoG-BrainScape-101086188)"
   ],
-  "Version": "1.0.18"
+  "Version": "1.0.19"
 }
