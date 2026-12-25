@@ -1,4 +1,5 @@
 1.0.19	2026-12-21
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Aligned Name and README H1 with upstream OSF title ('SVWM (Sztuka, 2024) (osf:z7kw3)'), added 5.09 Hz alongside 5.08626 Hz in README, condensed CHANGES under CI limit, and bumped Version.
 
 1.0.18	2026-12-20

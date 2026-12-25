@@ -1,5 +1,7 @@
 # SVWM (Sztuka, 2024) (osf:z7kw3)
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 Functional near-infrared spectroscopy (fNIRS) recordings of 37 healthy adults who performed a spatial visual working memory task with symmetrical and asymmetrical stimuli, in BIDS-NIRS format with SNIRF recordings (31.59 hours in total).
 
 ## Source
