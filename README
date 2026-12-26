@@ -33,7 +33,7 @@ Functional near-infrared spectroscopy (fNIRS) recordings of 37 healthy adults wh
 
 ## What was done in this deposit
 
-- The 37 SNIRF files were copied from the upstream BIDS release; the data, time vectors, probe, and event (stim) data of each were compared with the source and are identical. In the metadata tags of each file the SubjectID was set to the participant number (source value of the form sub_5), the source tag `sex` was removed, and the MeasurementDate was reduced to the recording year; the time of day was removed. The day and month of the recording dates are not in this deposit (CHANGES 1.0.12).
+- The 37 SNIRF files were copied from the upstream BIDS release and subsequently rebuilt value-by-value in HDF5 write mode; the data, time vectors, probe, and event (stim) data are preserved. In the metadata tags of each file, `SubjectID` is set to the BIDS participant label (`sub-<label>`), the source tag `sex` was removed, `MeasurementDate` is set to the fixed placeholder `1985-01-01`, and `MeasurementTime` is set to `00:00:00` with zero residual raw-byte acquisition dates or non-zero times.
 - events.tsv files and the unchanged coordsystem.json of the source were copied; channels.tsv lost the columns low_cutoff, high_cutoff, description and sampling_frequency (see Preprocessing; the sampling rate is in the sidecar); optodes.tsv coordinates are the source positions rounded to 6 significant digits; the sidecar fields listed above were set. participants.tsv and participants.json come from the authors' participants.csv and participants.json with the level descriptions added.
 - Participant labels are the numbers of the source release; no label was changed, and no participant crosswalk is included.
 - In version 1.0.16 the redundant upstream archive and files that the identifier screen cannot read were omitted, and earlier working files were removed from the published tree; the recordings and their optode positions were not touched. The converter that built the tree is in `code/conversion/`.
@@ -50,7 +50,7 @@ Functional near-infrared spectroscopy (fNIRS) recordings of 37 healthy adults wh
 - `sub-*/nirs/`: 37 participant directories, each containing one SNIRF recording and its `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json` sidecars.
 - `code/conversion/`: conversion scripts, configuration, and inputs; `code/processing/`: optional processing scripts; `code/qc/`: channel and unit QC records.
 - `derivatives/neuralreport/`: exactly four files: `dataset_description.json`, `README.md`, `summary.json`, and `report.html`.
-- `sourcedata/`: exactly 21 files: `LICENCE-source.txt`, `README`, `paper/LICENSE.txt`, `paper/10.1038_s41598-024-84988-8.txt`, `osf_z7kw3/EXCLUDED.tsv`, `osf_z7kw3/MANIFEST.tsv`, four `osf_z7kw3/main/` metadata/document files (`CITATION.cff`, `README.md`, `SztukaKuhn2024.bib`, `dataset_description.json`), three retained auxiliary montage files, four experiment-code files, two behavioural-analysis files, and two fNIRS-analysis files.
+- `sourcedata/`: removed on 2026-12-25 (original source archives remain available at the upstream OSF repository).
 - Root metadata: `participants.tsv`, `participants.json`, `task-svwm_events.json`, `dataset_description.json`, `CHANGES`, `LICENSE`, and `.bidsignore`.
 
 ## Discrepancies between the sources
