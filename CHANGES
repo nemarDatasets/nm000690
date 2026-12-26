@@ -1,3 +1,6 @@
+1.0.21	2026-12-26
+	- Aligned README with SourceDatasets[0].Version="1" and noted that Name preserves the exact upstream OSF title (SVWM).
+
 1.0.20	2026-12-26
 	- Removed missing sourcedata/osf_z7kw3/MANIFEST.tsv reference from SourceDatasets[0].Version (pinned to 1).
 
