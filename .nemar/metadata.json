@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "SVWM (Sztuka, 2024) (osf:z7kw3)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 37 healthy adults performing a spatial visual working memory task with symmetrical and asymmetrical stimuli. Recordings are provided in BIDS-NIRS format as SNIRF files, totalling about 31.6 hours, with events, optode positions and participant information. The data support investigation of the neurocognitive and behavioral processing of symmetry and asymmetry in working memory.",
-  "methods_description": "Data were acquired with two NIRx NIRSport2 systems (LED sources, avalanche photodiode detectors, 760 and 850 nm) at about 5.09 Hz, with 32 sources, 46 detectors and 116 source-detector pairs including 16 short-separation channels. After a roughly 5-minute eyes-closed baseline, participants completed 4 blocks of 72 trials. Each trial showed 2 or 4 abstract patterns for 250 ms, followed by a 2 s delay and a probe, and participants answered by mouse click. Event markers were sent via Lab Streaming Layer.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 37 healthy adults performing a spatial visual working memory task with symmetrical and asymmetrical stimuli. Each participant completed a closed-eyes baseline followed by four blocks of 72 trials, with memory load of 2 or 4 items and probe symmetry manipulated. The data are provided in BIDS-NIRS format as SNIRF files with event markers, optode positions and participant metadata, and accompany a study of the neurocognitive dynamics of symmetry processing in working memory.",
+  "methods_description": "Continuous-wave fNIRS was acquired with two NIRx NIRSport2 systems (LED sources, avalanche photodiode detectors, 760 and 850 nm) using Aurora software at about 5.09 Hz. The montage had 32 sources, 46 detectors and 116 source-detector pairs, including 16 short-separation channels. Task markers were sent via Lab Streaming Layer. Each trial showed a fixation cross with jitter, 2 or 4 patterns for 250 ms, a 2 s delay, and a probe answered by mouse click.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -12,9 +12,6 @@
   "keywords": [
     {
       "term": "fNIRS"
-    },
-    {
-      "term": "near-infrared spectroscopy"
     },
     {
       "term": "Memory, Short-Term",
@@ -30,6 +27,9 @@
     },
     {
       "term": "SNIRF"
+    },
+    {
+      "term": "spatial cognition"
     }
   ],
   "related_identifiers": [
@@ -52,11 +52,6 @@
       "identifier": "https://nemar.org/dataset/nm000690",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.17605/OSF.IO/Z7KW3",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
     }
   ],
   "funding_references": [
@@ -74,7 +69,7 @@
     "nirs"
   ],
   "sizes": [
-    "3.94 GB (174 files)"
+    "3.94 GB (160 files)"
   ],
   "formats": [
     ".html",
@@ -87,5 +82,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "32b3eda4b141d34be9d7638d0d323e9d4413b408457a95c4b7f941b70d039ce9"
+  "source_hash": "68950dc6c94d4d34904da3996939ea7a2e44bbde0de6c07e14a82efd02773eb5"
 }
