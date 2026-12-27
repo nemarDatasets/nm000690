@@ -1,4 +1,5 @@
 1.0.21	2026-12-26
+	- README: corrected the explanation of the Name and removed references to source files that are not part of this copy (2026-12-27).
 	- Aligned README with SourceDatasets[0].Version="1" and noted that Name preserves the exact upstream OSF title (SVWM).
 
 1.0.20	2026-12-26
