@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "SVWM (Sztuka, 2024): fNIRS of 37 adults during a symmetry and visual working memory task",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 37 healthy adults performing a spatial visual working memory task with symmetrical and asymmetrical stimuli. Participants completed 288 trials across 4 blocks, with memory load of 2 or 4 items and probe symmetry manipulated. Data are provided in BIDS-NIRS format as SNIRF files with events, channel, and optode information, totaling about 31.6 hours of recording.",
-  "methods_description": "Two NIRx NIRSport2 systems (LED sources, avalanche photodiode detectors, 760 and 850 nm) recorded with Aurora software at about 5.09 Hz, using 32 sources, 46 detectors and 116 source-detector pairs including 16 short-separation channels. After a roughly 5-minute eyes-closed baseline, participants viewed 2 or 4 abstract patterns for 250 ms, followed by a 2 s delay and a mouse-click probe response. Event markers were sent through Lab Streaming Layer.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 37 healthy adults performing a spatial visual working memory task with symmetrical and asymmetrical stimuli. Data are provided in BIDS-NIRS format as SNIRF files, with a closed-eyes baseline followed by 288 trials crossing probe symmetry with memory load (2 or 4 items). The dataset supports study of the neurocognitive and behavioral processing of symmetry and asymmetry in working memory.",
+  "methods_description": "Recordings were acquired with two NIRx NIRSport2 systems (LED sources, avalanche photodiode detectors, 760 and 850 nm) using Aurora software at about 5.09 Hz. The montage has 32 sources, 46 detectors and 116 source-detector pairs, 16 of them short-separation. After a roughly 5-minute eyes-closed baseline, participants completed 4 blocks of 72 trials. Each trial showed 2 or 4 patterns for 250 ms, followed by a 2 s delay and a mouse-click response to a probe. Event markers were sent through Lab Streaming Layer.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,23 +14,22 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "Memory, Short-Term",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
-    },
-    {
-      "term": "visual working memory"
     },
     {
       "term": "symmetry"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "visual working memory"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -53,11 +52,6 @@
       "identifier": "https://nemar.org/dataset/nm000690",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.17605/OSF.IO/Z7KW3",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
     }
   ],
   "funding_references": [
@@ -88,5 +82,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "3b6ed1588c3ee71522c5704f4fb0243546519dfeb486a17ad8fc7d74781a23e0"
+  "source_hash": "3a15139e19061b59410375679fdffe126fe1cc9ea2cedb97d0b7ee7445be18d3"
 }
