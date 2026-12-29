@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `SVWM (Sztuka, 2024) (osf:z7kw3)`.
+Automated signal quality and feasibility summary for `SVWM (Sztuka, 2024): fNIRS of 37 adults during a symmetry and visual working memory task`.
 
 - **QC Status**: PASSED
 - **Modality**: FNIRS

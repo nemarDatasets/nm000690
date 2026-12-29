@@ -1,41 +1,35 @@
 1.0.21	2026-12-26
-	- README: corrected the explanation of the Name and removed references to source files that are not part of this copy (2026-12-27).
-	- Aligned README with SourceDatasets[0].Version="1" and noted that Name preserves the exact upstream OSF title (SVWM).
+  - Marked 18 dark channel rows without a heartbeat bad in 4 recordings; README describes them (2026-12-29). No recording changed.
+  - Name: description instead of the archive number, also in README and neuralreport. This history shortened (2026-12-29).
+  - README: explanation of the Name and references to source files corrected (2026-12-27).
 
 1.0.20	2026-12-26
-	- Removed missing sourcedata/osf_z7kw3/MANIFEST.tsv reference from SourceDatasets[0].Version (pinned to 1).
+  - SourceDatasets version pinned to 1.
 
 1.0.19	2026-12-21
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-  - Aligned Name and README H1 with upstream OSF title ('SVWM (Sztuka, 2024) (osf:z7kw3)'), added 5.09 Hz alongside 5.08626 Hz in README, condensed CHANGES under CI limit, and bumped Version.
+  - Name and README title follow the OSF title SVWM; sampling rate 5.09 Hz (5.08626 Hz).
 
 1.0.18	2026-12-20
-  - Sanitized code/ paths and provenance text, replacing local environment paths and internal worker/curation labels with neutral wording and `<PATH_TO_DATA>` placeholders; aligned the converter configuration Name with dataset_description.json.
-  - Verified the official byte-exact NEMAR CC-BY-4.0 LICENSE.
+  - Paths in code/ replaced; CC-BY-4.0 LICENSE verified.
 
 1.0.17	2026-12-12
-  - Name set to "Symmetry and Visual Working Memory (SVWM) Task Raw fNIRS Recordings" (descriptive conversion title naming task, modality and raw signal level; the upstream OSF project title "SVWM" at 10.17605/OSF.IO/Z7KW3 is cited separately in README).
-  - dataset_description.json: stripped the "doi:" prefix from SourceDatasets[0].DOI (now "10.17605/OSF.IO/Z7KW3"), aligned Authors with the sole OSF/DataCite dataset creator ("Izabela Maria Sztuka"), and expanded EthicsApprovals[0] to the full verbatim ethics sentence from Sztuka and Kühn (2025).
+  - Name changed (no longer in use). Authors: the only creator of the OSF record. EthicsApprovals: full sentence from Sztuka and Kühn (2025).
 
 1.0.16	2026-12-06
-  - Name set to "SVWM (Sztuka et al., 2024)": the title of the OSF record is "SVWM", which is shorter than 25 characters, so the first author and the year of the record are appended (it was "Symmetry and Visual Working Memory (SVWM)").
-  - sourcedata/osf_z7kw3/main/rawdata.zip removed (the identifier screen could not read the archive; the recordings and sidecars it holds are in sub-*). The behavioural tables and per-participant scans.tsv files inside it are not deposited. Also removed: sourcedata/subject_map.tsv (an identity list of participant numbers) and sourcedata/osf_z7kw3/main/auxiliary/montage/Standard.tpl (a format the identifier screen cannot read). EXCLUDED.tsv, sourcedata/README and README list what is left out.
+  - Name changed (no longer in use). Source archive removed; the recordings and sidecars it holds are in sub-*.
 
 1.0.15	2026-11-30
-  - README and sourcedata/README: the statements that the paper PDF is included were corrected (the PDF was removed earlier, see below); only the files present are listed (the plain-text copy of the paper), and the paper stays cited by DOI.
-  - README and sourcedata/README: sourcedata/ is described as the release files as downloaded except for the de-identification edits recorded in CHANGES (it said 'exactly as downloaded'); the checksum and date notes say that the edited files no longer match the download.
+  - README: paper is cited by DOI, not included.
 
 1.0.14	2026-11-29
-  - README title set to the dataset Name "Symmetry and Visual Working Memory (SVWM)" (it was "fNIRS during spatial visual working memory for symmetrical and asymmetrical stimuli in adults (Sztuka and Kühn 2025)").
-  - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
+  - README title set to the dataset Name.
 
 1.0.13	2026-11-29
-  - Spreadsheets converted to tab-separated text (one .tsv per sheet, cell values only) and the .xlsx originals removed, because the identifier screen treats office files as documents: sourcedata/osf_z7kw3/main/auxiliary/AtlasViewer_OptodePosition.xlsx (1 sheet).
-  - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
+  - Source spreadsheet converted to text (since removed).
 
 1.0.12	2026-11-29
-  - SNIRF metadata scrubbed in 37 BIDS recording(s): MeasurementDate set to 1 January of the recording year (74 tag(s) over tree and archives). Signal data unchanged.
-  - The upstream BIDS archive was rewritten; 37 SNIRF file(s) had MeasurementDate reduced to the recording year; 9 entries were removed (editor debris, images or documents). The archive was later omitted from the published tree in 1.0.16.
+  - Placeholder dates in 37 SNIRF files; signal data unchanged.
 
 1.0.11	2026-11-29
   - Prior metadata and documentation updates.

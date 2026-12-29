@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-26T22:29:48+00:00",
   "dataset_id": "nm000690",
-  "dataset_title": "SVWM (Sztuka, 2024) (osf:z7kw3)",
+  "dataset_title": "SVWM (Sztuka, 2024): fNIRS of 37 adults during a symmetry and visual working memory task",
   "modality": "fnirs",
   "wrapper_class": "BidsFnirs",
   "tier": "light",
